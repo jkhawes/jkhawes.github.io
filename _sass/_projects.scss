@@ -1,0 +1,192 @@
+/* ==========================================================================
+   PROJECTS PAGE (/research/)
+   ========================================================================== */
+
+$lab-green      : #2a6e49;
+$lab-green-dark : #0c1f16;
+$lab-green-pale : #eef3ee;
+$lab-ink        : #13231b;
+$lab-muted      : #4a5a51;
+$lab-line       : #b9c8bd;
+
+.projects {
+  font-size: 16px;
+  color: $lab-ink;
+
+  h1, h2, h3, p, ul { margin: 0; padding: 0; border: 0; }
+  ul { list-style: none; }
+  li { margin: 0; }
+}
+
+.projects__wrap {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* Intro */
+.projects__intro {
+  padding-top: 64px;
+  padding-bottom: 48px;
+
+  h1 {
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    color: $lab-ink;
+  }
+
+  p {
+    max-width: 680px;
+    margin-top: 20px;
+    font-size: 20px;
+    line-height: 1.5;
+    color: $lab-muted;
+  }
+}
+
+.projects__browse {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 44px;
+  color: $lab-muted;
+
+  span, a { margin-right: 24px; }
+  a { font-weight: 600; text-decoration: underline; text-underline-offset: 5px; }
+}
+
+/* Featured projects: on phones the photo sits above the text */
+.project-banner {
+  position: relative;
+  display: block;
+  margin-bottom: 12px;
+  overflow: hidden;
+  background: $lab-green-dark;
+  text-decoration: none;
+
+  &:last-child { margin-bottom: 0; }
+  &:focus-visible { outline: 4px solid #6dd9a8; outline-offset: -4px; }
+}
+
+.project-banner__photo {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.project-banner__body {
+  padding-top: 28px;
+  padding-bottom: 36px;
+}
+
+.project-banner__text { max-width: 560px; }
+
+.projects .project-banner__status,
+.projects .project-banner__title,
+.projects .project-banner__summary,
+.project-banner__more { color: #fff; }
+
+.projects .project-banner__status { font-size: 16px; font-weight: 500; line-height: 1.5; }
+
+.projects .project-banner__title {
+  margin-top: 12px;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.projects .project-banner__summary { margin-top: 16px; font-size: 18px; line-height: 1.55; }
+
+.project-banner__more {
+  display: inline-block;
+  margin-top: 22px;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.project-banner:hover .project-banner__more { text-decoration-thickness: 3px; }
+
+/* The rest, as a list by theme */
+.projects__more {
+  padding-top: 72px;
+  padding-bottom: 72px;
+  background: $lab-green-pale;
+
+  h2 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+}
+
+.project-group { margin-top: 40px; }
+
+.projects .project-group__title {
+  padding-bottom: 18px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.project-row {
+  display: block;
+  padding: 22px 0;
+  border-top: 1px solid $lab-line;
+  text-decoration: none;
+
+  &:hover .project-row__title { color: $lab-green; text-decoration: underline; }
+}
+
+.project-row__title,
+.project-row__summary,
+.project-row__status { display: block; }
+
+.project-row__title { font-size: 19px; font-weight: 600; line-height: 1.35; color: $lab-ink; }
+.project-row__summary { margin-top: 4px; font-size: 16px; line-height: 1.5; color: $lab-muted; }
+
+.project-row__status { margin-top: 6px; font-size: 16px; font-weight: 500; color: $lab-green; }
+.project-row__status--complete { color: $lab-muted; }
+.project-row__status--seeking-funding { color: #94420a; }
+
+.projects .projects__contact { margin-top: 56px; font-size: 16px; line-height: 1.6; color: $lab-muted; }
+
+/* Wider screens: text on top of the photo, group title beside its list */
+@media (min-width: 768px) {
+  .projects__intro h1 { font-size: 56px; }
+
+  .project-banner { display: flex; align-items: center; min-height: 460px; }
+
+  .project-banner__photo { position: absolute; top: 0; left: 0; height: 100%; }
+
+  .project-banner::after {
+    content: "";
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background: linear-gradient(90deg, rgba(8, 24, 17, 0.86) 0, rgba(8, 24, 17, 0.7) 620px, rgba(8, 24, 17, 0) 1120px);
+  }
+
+  .project-banner__body { position: relative; z-index: 1; padding-top: 56px; padding-bottom: 56px; }
+  .projects .project-banner__title { font-size: 42px; }
+
+  .projects__more h2 { font-size: 40px; }
+
+  .project-group { display: flex; }
+  .projects .project-group__title { flex: 0 0 30%; box-sizing: border-box; padding: 22px 48px 0 0; }
+  .project-group__list { flex: 1 1 0; min-width: 0; }
+
+  .project-row { display: flex; justify-content: space-between; align-items: baseline; }
+  .project-row__text { flex: 1 1 0; min-width: 0; padding-right: 32px; }
+  .project-row__status { flex: 0 0 130px; margin-top: 0; }
+}

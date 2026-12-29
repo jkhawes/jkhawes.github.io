@@ -1,102 +1,74 @@
 ---
-layout: archive
-title: "Research"
+layout: default
+title: "Research Projects"
 permalink: /research/
-author_profile: false
+redirect_from:
+  - /projects/
 ---
-
+{% comment %}
+  Everything here comes from _data/projects.yml. To change which projects get a
+  photo banner, edit "featured" there. Styles are in _sass/_projects.scss.
+{% endcomment %}
 {% include base_path %}
+{% assign all_projects = site.data.projects.projects %}
+{% assign featured = all_projects | where_exp: "p", "p.featured" | sort: "featured" %}
+{% assign themes = "Community and Infrastructure Resilience|Smart Rural Places|Sustainable Economy and Environment|Computing for Sustainability, Resilience, and Justice Research|Equitable Communities" | split: "|" %}
 
-<style>
-.research-intro {
-  max-width: 720px;
-  font-size: 0.95rem;
-  line-height: 1.8;
-  color: #333;
-  margin-bottom: 2.5em;
-}
+<main class="projects">
 
-.research-browse {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1.5em;
-  margin-bottom: 3em;
-}
+  <header class="projects__intro projects__wrap">
+    <h1>Research projects</h1>
+    <p>The HES Lab studies how built, natural, and social systems interact, from Wyoming and Alaska to Europe and beyond.</p>
+    <nav class="projects__browse" aria-label="Other ways to browse projects">
+      <span>Browse by</span>
+      <a href="{{ base_path }}/research/topics/">Theme</a>
+      <a href="{{ base_path }}/research/geography/">Location</a>
+      <a href="{{ base_path }}/research/status/">Status and date</a>
+    </nav>
+  </header>
 
-.browse-card {
-  display: flex;
-  flex-direction: column;
-  border: 1px solid #ddd;
-  border-radius: 10px;
-  padding: 1.6em 1.8em 1.4em;
-  text-decoration: none;
-  color: inherit;
-  background: #fff;
-  transition: border-color 0.15s, box-shadow 0.15s;
-}
-.browse-card:hover {
-  border-color: #2a6e49;
-  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-  text-decoration: none !important;
-  color: inherit;
-}
-.browse-card:hover .browse-card__title { text-decoration: underline; }
+  <section class="projects__banners" aria-label="Featured projects">
+    {% for project in featured %}
+    <a class="project-banner" href="{{ base_path }}/research/{{ project.id }}/">
+      <img class="project-banner__photo" src="{{ base_path }}{{ project.banner_image }}" srcset="{{ base_path }}{{ project.banner_image_small }} 900w, {{ base_path }}{{ project.banner_image }} 1920w" sizes="100vw" alt="{{ project.banner_alt }}" style="object-position: {{ project.banner_position | default: '50% 50%' }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+      <div class="project-banner__body projects__wrap">
+        <div class="project-banner__text">
+          <p class="project-banner__status">{% if project.status == 'seeking-funding' %}Seeking funding{% else %}{{ project.status | capitalize }}{% endif %}, {{ project.year_start }} to {{ project.year_end | default: 'present' }}</p>
+          <h2 class="project-banner__title">{{ project.banner_title | default: project.title }}</h2>
+          <p class="project-banner__summary">{{ project.summary }}</p>
+          <span class="project-banner__more">Read about this project</span>
+        </div>
+      </div>
+    </a>
+    {% endfor %}
+  </section>
 
-.browse-card__icon {
-  font-size: 1.8rem;
-  margin-bottom: 0.6em;
-  line-height: 1;
-}
+  <section class="projects__more">
+    <div class="projects__wrap">
+      <h2>More projects</h2>
+      {% for theme in themes %}
+      {% assign rows = all_projects | where: "group", theme | where_exp: "p", "p.featured == nil" %}
+      {% if rows.size > 0 %}
+      <div class="project-group">
+        <h3 class="project-group__title">{{ theme }}</h3>
+        <ul class="project-group__list">
+          {% for project in rows %}
+          <li>
+            <a class="project-row" href="{{ base_path }}/research/{{ project.id }}/">
+              <span class="project-row__text">
+                <span class="project-row__title">{{ project.title }}</span>
+                <span class="project-row__summary">{{ project.summary }}</span>
+              </span>
+              <span class="project-row__status project-row__status--{{ project.status }}">{% if project.status == 'seeking-funding' %}Seeking funding{% else %}{{ project.status | capitalize }}{% endif %}</span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+      {% endfor %}
+      <p class="projects__contact">Questions or collaboration inquiries? Reach out at <a href="mailto:jhawes@uwyo.edu">jhawes@uwyo.edu</a>.</p>
+    </div>
+  </section>
 
-.browse-card__title {
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: #111;
-  margin: 0 0 0.4em;
-}
-
-.browse-card__desc {
-  font-size: 0.83rem;
-  color: #666;
-  line-height: 1.6;
-  margin: 0;
-  flex-grow: 1;
-}
-
-.browse-card__arrow {
-  margin-top: 1.2em;
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: #2a6e49;
-  letter-spacing: 0.03em;
-}
-</style>
-
-<p class="research-intro">The HES Lab studies sustainability, resilience, and justice in coupled natural-human systems. We work at the intersection of built, natural, and social systems — using computational and social-science methods to understand how communities and infrastructures can be made more resilient and environmentally responsible. Our current research spans smart rural communities, critical infrastructure, hazard modeling, circular economy, and food systems.</p>
-
-<div class="research-browse">
-
-  <a href="/research/topics/" class="browse-card">
-    <div class="browse-card__icon">&#127776;</div>
-    <p class="browse-card__title">Browse by Topic</p>
-    <p class="browse-card__desc">Explore projects organized by research topic — from circular economy and food systems to critical infrastructure and wildfire.</p>
-    <div class="browse-card__arrow">Browse topics &rarr;</div>
-  </a>
-
-  <a href="/research/geography/" class="browse-card">
-    <div class="browse-card__icon">&#127758;</div>
-    <p class="browse-card__title">Browse by Geography</p>
-    <p class="browse-card__desc">See where our research takes place on an interactive map, from Wyoming and Alaska to Europe and beyond.</p>
-    <div class="browse-card__arrow">Explore the map &rarr;</div>
-  </a>
-
-  <a href="/research/status/" class="browse-card">
-    <div class="browse-card__icon">&#128197;</div>
-    <p class="browse-card__title">Browse by Status &amp; Date</p>
-    <p class="browse-card__desc">View active, completed, and funding-stage projects organized by timeline.</p>
-    <div class="browse-card__arrow">View timeline &rarr;</div>
-  </a>
-
-</div>
-
-<p style="font-size:0.85rem; color:#888;">Questions or collaboration inquiries? Reach out at <a href="mailto:jhawes@uwyo.edu">jhawes@uwyo.edu</a>.</p>
+</main>

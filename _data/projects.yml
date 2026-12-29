@@ -1,7 +1,12 @@
+# Used by the projects page (/research/):
+#   summary:   one line shown for each project
+#   featured:  1, 2, 3... shows the project as a large photo banner, in that order.
+#              Needs the banner_ fields. Remove "featured" to move it back to the list.
 projects:
 
   - id: urban-symbiosis
     title: "Urban Symbiosis"
+    summary: "Citizen-led sharing of materials and resources within cities."
     status: complete
     year_start: 2021
     year_end: 2026
@@ -40,6 +45,7 @@ projects:
 
   - id: ai-best-practices-ie
     title: "AI Best Practices for Industrial Ecology"
+    summary: "How well machine learning is applied and reproduced in the field."
     status: active
     year_start: 2023
     year_end: null
@@ -79,6 +85,7 @@ projects:
 
   - id: stylized-facts-ce
     title: "Stylized Facts for the Circular Economy"
+    summary: "What is reliably known about circular economy systems."
     status: active
     year_start: 2025
     year_end: null
@@ -110,6 +117,7 @@ projects:
 
   - id: glo-force
     title: "GLO-FORCE: Urban Food Systems Resilience"
+    summary: "Strengthening urban food supply chains, with a planned pilot in St. Louis."
     status: seeking-funding
     year_start: 2025
     year_end: null
@@ -144,6 +152,7 @@ projects:
 
   - id: few-meter
     title: "FEW-Meter"
+    summary: "Food, energy, and water flows of urban farms across five countries."
     status: complete
     year_start: 2018
     year_end: 2024
@@ -219,6 +228,13 @@ projects:
 
   - id: arcap
     title: "ARCAP — Alaska Railbelt Critical Assets Project"
+    summary: "Tracing how a disruption at the Port of Alaska, a single point of failure for the state’s supply chain, would spread to communities from Fairbanks to the Kenai Peninsula."
+    featured: 1
+    banner_title: "ARCAP: Alaska Railbelt Critical Assets Project"
+    banner_image: /images/projects/arcap.jpg
+    banner_image_small: /images/projects/arcap-900.jpg
+    banner_alt: "Weathered wooden pilings on a rocky Alaska shoreline, with harbor cranes across the water"
+    banner_position: "50% 40%"
     status: active
     year_start: 2025
     year_end: null
@@ -253,6 +269,13 @@ projects:
 
   - id: smoke-tourism
     title: "The Impact of Wildfire Smoke on Tourism in the GYE"
+    summary: "Estimating how smoke affects visitation, recreation, and gateway community livelihoods in one of the most visited landscapes in the United States."
+    featured: 2
+    banner_title: "Wildfire Smoke and Tourism in Greater Yellowstone"
+    banner_image: /images/projects/smoke-tourism.jpg
+    banner_image_small: /images/projects/smoke-tourism-900.jpg
+    banner_alt: "The snow-covered Teton Range under a blue sky"
+    banner_position: "60% 40%"
     status: active
     year_start: 2025
     year_end: null
@@ -286,6 +309,7 @@ projects:
 
   - id: climes-jfsp
     title: "Inventory and Evaluation of Operational Fire Potential Forecasts Across Scales for Decision Support"
+    summary: "Which fire forecast products are most reliable, and when."
     status: active
     year_start: 2026
     year_end: 2029
@@ -315,6 +339,7 @@ projects:
 
   - id: coupled-hazard-modeling
     title: "Coupled Hazard Modeling for Rural and Gateway Communities"
+    summary: "Linking wildfire, atmospheric, and social models across Wyoming."
     status: seeking-funding
     year_start: 2025
     year_end: null
@@ -351,6 +376,7 @@ projects:
 
   - id: digital-twins-smart-rural-places
     title: "Digital Twins for Smart Rural Places"
+    summary: "Living simulations for local infrastructure in Laramie and Afton."
     status: active
     year_start: 2025
     year_end: null
@@ -392,6 +418,7 @@ projects:
 
   - id: sovi-wildfire-wyoming
     title: "The Geography of Social Vulnerability and Wildfire Risk across Wyoming"
+    summary: "A Wyoming-specific vulnerability index mapped against wildfire hazard."
     status: active
     year_start: 2025
     year_end: null
@@ -424,6 +451,7 @@ projects:
 
   - id: ai-cea
     title: "AI-Optimized Controlled Environment Agriculture"
+    summary: "Cutting the energy use and carbon footprint of indoor farms."
     status: active
     year_start: 2025
     year_end: null
@@ -462,6 +490,13 @@ projects:
 
   - id: ai-wyoming-by-wyoming
     title: "AI for Wyoming, By Wyoming"
+    summary: "Asking Wyomingites what they understand and worry about as data centers, smart agriculture, and AI-assisted governance arrive, to support AI development that reflects rural values."
+    featured: 3
+    banner_title: "AI for Wyoming, By&nbsp;Wyoming"
+    banner_image: /images/projects/ai-wyoming-by-wyoming.jpg
+    banner_image_small: /images/projects/ai-wyoming-by-wyoming-900.jpg
+    banner_alt: "Alpine lakes and snowfields seen from Medicine Bow Peak in Wyoming"
+    banner_position: "50% 45%"
     status: active
     year_start: 2026
     year_end: null
@@ -498,6 +533,7 @@ projects:
 
   - id: signals-wyoming
     title: "Signals for Understanding Wyoming Water and Fire Futures"
+    summary: "Groundwork for community-based hazard planning in the Wind River Basin."
     status: active
     year_start: 2026
     year_end: null
@@ -535,6 +571,7 @@ projects:
 
   - id: digital-twin-readiness
     title: "Digital Twin Readiness and Equity in Small Cities"
+    summary: "Whether digital twins deepen or reduce inequality in small cities."
     status: active
     year_start: 2025
     year_end: null
@@ -578,6 +615,7 @@ projects:
 
   - id: blue-gentrification-michigan
     title: "Assessing Gentrification in Michigan's Coastal Communities"
+    summary: "Mapping blue gentrification across 46 Great Lakes communities."
     status: active
     year_start: 2023
     year_end: null
