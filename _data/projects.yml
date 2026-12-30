@@ -228,7 +228,7 @@ projects:
 
   - id: arcap
     title: "ARCAP — Alaska Railbelt Critical Assets Project"
-    summary: "Tracing how a disruption at the Port of Alaska, a single point of failure for the state’s supply chain, would spread to communities from Fairbanks to the Kenai Peninsula."
+    summary: "Tracing how a disruption at the Port of Alaska, a critical entry point for the region, would spread to communities from Fairbanks to the Kenai Peninsula."
     featured: 1
     banner_title: "ARCAP: Alaska Railbelt Critical Assets Project"
     banner_image: /images/projects/arcap.jpg
@@ -255,7 +255,7 @@ projects:
         - "Alaska"
       regions:
         - "Alaska"
-    short_description: "Examines critical infrastructure resilience across Alaska's Railbelt region — the interconnected corridor of communities, utilities, and supply networks stretching from Fairbanks to the Kenai Peninsula. A central focus is the Port of Alaska, a single point of failure for the entire state's supply chain, analyzed through infrastructure assessment, expert elicitation, and tabletop exercises to understand cascading vulnerabilities and inform mitigation investment."
+    short_description: "Examines critical infrastructure resilience across Alaska's Railbelt region — the interconnected corridor of communities, utilities, and supply networks stretching from Fairbanks to the Kenai Peninsula. A central focus is the Port of Alaska, a critical entry point for the region, analyzed through infrastructure assessment, expert elicitation, and tabletop exercises to understand cascading vulnerabilities and inform mitigation investment."
     hes_contributors:
       - "Dr. Jake Hawes (PI)"
       - "Dr. Vanessa Lueck"
