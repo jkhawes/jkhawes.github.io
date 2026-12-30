@@ -1,22 +1,30 @@
 # The five research themes, in the order they appear on /research/topics/.
 # "name" must match the "group" of each project in projects.yml.
+# The home_ fields are used on the homepage. The first theme is the wide banner there.
 - name: "Community and Infrastructure Resilience"
   description: "How communities, supply chains, and physical systems respond to and recover from hazard events."
+  home_description: "How communities and physical systems respond to hazards, supply chain disruption, and climate change"
+  home_image: /images/projects/arcap.jpg
   image: /images/projects/arcap-900.jpg
   alt: "Weathered wooden pilings on a rocky Alaska shoreline, with harbor cranes across the water"
 - name: "Smart Rural Places"
   description: "Digital tools, sensing, and AI that help small towns and rural communities make better decisions."
+  home_description: "Digital tools, AI, and smart systems applied to rural communities and small towns"
   image: /images/projects/ai-wyoming-by-wyoming-900.jpg
   alt: "Alpine lakes and snowfields seen from Medicine Bow Peak in Wyoming"
 - name: "Sustainable Economy and Environment"
   description: "How economic and ecological systems interact, from urban food systems to coastal land markets."
+  home_description: "Urban food systems, circular economy, indoor farming, and sustainable land markets"
   image: /images/themes/sustainable-economy.jpg
   alt: "Rows of leafy greens growing inside a polytunnel"
 - name: "Computing for Sustainability, Resilience, and Justice Research"
   description: "The computational methods and tools that researchers use to study environmental and social systems."
+  home_description: "AI, machine learning, and decision-support tools for environmental and social research"
+  home_title: "Computing for Sustainability Research"
   image: /images/themes/computing.jpg
   alt: "Solar panels on a rooftop surrounded by trees"
 - name: "Equitable Communities"
   description: "Who bears the costs and who captures the benefits of environmental change and development."
+  home_description: "Who bears the costs and captures the benefits of environmental change and infrastructure investment"
   image: /images/themes/equitable-communities.jpg
   alt: "Raised beds, a bench, and a greenhouse in a city courtyard garden"

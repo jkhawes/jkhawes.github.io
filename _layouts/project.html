@@ -1,8 +1,79 @@
 ---
 layout: default
 ---
-
+{% comment %}
+  One layout for every project page.
+  - Text, team, funding and outputs come from the project's file in _research.
+  - The banner photo, short title and one-line summary come from _data/projects.yml,
+    matched by id. With no banner_image there, the page gets a green heading instead.
+  - Older theme pages that set header.overlay_image keep their previous design (below).
+{% endcomment %}
 {% include base_path %}
+
+{% unless page.header.overlay_image %}
+{% assign path_parts = page.url | split: "/" %}
+{% assign project_id = path_parts | last %}
+{% assign project = site.data.projects.projects | where: "id", project_id | first %}
+{% assign related = "" | split: "" %}
+{% for p in site.data.projects.projects %}
+  {% if p.group == project.group and p.id != project_id and related.size < 4 %}{% assign related = related | push: p %}{% endif %}
+{% endfor %}
+
+<main class="projects project-page">
+  <header class="project-head{% if project.banner_image %} project-head--photo{% endif %}">
+    {% if project.banner_image %}<img src="{{ base_path }}{{ project.banner_image }}" srcset="{{ base_path }}{{ project.banner_image_small }} 900w, {{ base_path }}{{ project.banner_image }} 1920w" sizes="100vw" alt="{{ project.banner_alt }}" style="object-position: {{ project.banner_position | default: '50% 50%' }}">{% endif %}
+    <div class="project-head__body">
+      <div class="projects__wrap">
+        <p class="project-head__status">{% if page.status == 'seeking-funding' %}Seeking funding{% else %}{{ page.status | capitalize }}{% endif %}{% if page.year_start %}, {{ page.year_start }} to {{ page.year_end | default: 'present' }}{% endif %}</p>
+        <h1>{{ project.banner_title | default: page.title }}</h1>
+        {% if project.summary %}<p class="project-head__summary">{{ project.summary }}</p>{% endif %}
+      </div>
+    </div>
+  </header>
+
+  <div class="project-body projects__wrap">
+    <div class="project-body__text">
+      {{ content }}
+      {% if page.links and page.links.size > 0 %}
+      <p class="project-body__links">{% for link in page.links %}<a class="lab-button" href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>
+      {% endif %}
+    </div>
+    <dl class="project-facts">
+      {% if page.hes_contributors.size > 0 %}<div><dt>HES Lab</dt>{% for person in page.hes_contributors %}<dd>{{ person }}</dd>{% endfor %}</div>{% endif %}
+      {% if page.collaborators.size > 0 %}<div><dt>Collaborators</dt>{% for collab in page.collaborators %}<dd>{% if collab.url and collab.url != "" %}<a href="{{ collab.url }}">{{ collab.name }}</a>{% else %}{{ collab.name | default: collab }}{% endif %}</dd>{% endfor %}</div>{% endif %}
+      {% if page.funders.size > 0 %}<div><dt>Funding</dt>{% for funder in page.funders %}<dd>{{ funder }}</dd>{% endfor %}</div>{% elsif page.sponsor and page.sponsor != "" and page.sponsor != "Seeking funding" %}<div><dt>Funding</dt><dd>{{ page.sponsor }}</dd></div>{% endif %}
+      {% if page.geography.places.size > 0 %}<div><dt>Where</dt>{% for place in page.geography.places %}<dd>{{ place }}</dd>{% endfor %}</div>{% endif %}
+    </dl>
+  </div>
+
+  {% if page.outputs.size > 0 %}
+  <section class="project-outputs">
+    <div class="project-group projects__wrap">
+      <h2 class="project-group__title">Papers and outputs</h2>
+      <ul class="project-group__list">
+        {% for output in page.outputs %}
+        <li>
+          <p class="by-year__title">{% if output.url and output.url != "" %}<a href="{{ output.url }}" target="_blank">{{ output.label }}</a>{% else %}{{ output.label }}{% endif %}</p>
+          {% if output.citation %}<p class="by-year__authors">{{ output.citation }}</p>{% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if related.size > 0 %}
+  <section class="project-related">
+    <div class="project-group projects__wrap">
+      <h2 class="project-group__title">Related projects</h2>
+      <ul class="project-group__list">
+        {% for p in related %}{% include project-row.html project=p %}{% endfor %}
+      </ul>
+    </div>
+  </section>
+  {% endif %}
+</main>
+{% else %}
 
 {% if page.header.overlay_image %}
 <div class="proj-hero" style="background-image: url('{{ page.header.overlay_image }}')">
@@ -167,3 +238,4 @@ layout: default
     </div>
   </article>
 </div>
+{% endunless %}

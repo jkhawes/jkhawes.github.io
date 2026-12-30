@@ -81,7 +81,7 @@
 .by-year__group {
   padding-bottom: 36px;
 
-  h2 { padding-bottom: 14px; font-size: 28px; font-weight: 700; line-height: 1.3; letter-spacing: -0.02em; color: $lab-green; }
+  h2, h3 { padding-bottom: 14px; font-size: 28px; font-weight: 700; line-height: 1.3; letter-spacing: -0.02em; color: $lab-green; }
   li { padding: 18px 0; border-top: 1px solid $lab-line; }
 }
 
@@ -102,7 +102,7 @@
 
   .by-year { padding-top: 64px; }
   .by-year__group { display: flex; }
-  .by-year__group h2 { flex: 0 0 168px; padding-top: 14px; }
+  .by-year__group h2, .by-year__group h3 { flex: 0 0 168px; padding-top: 14px; }
   .by-year__group ul { flex: 1 1 0; min-width: 0; }
   .by-year__talk { display: flex; justify-content: space-between; }
   .by-year__kind { flex: 0 0 140px; margin: 0 0 0 32px; }

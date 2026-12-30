@@ -1,0 +1,227 @@
+/* ==========================================================================
+   HOMEPAGE, BLOG LIST AND SINGLE PROJECT PAGES
+   Uses the colors and base styles in _projects.scss
+   ========================================================================== */
+
+/* Homepage: the menu sits on top of the photo */
+.home-page {
+  padding-top: 0;
+
+  .masthead { position: absolute; background: transparent; border-bottom: 0; }
+  .greedy-nav { background: transparent; }
+  .greedy-nav .visible-links > li > a { color: #fff; }
+  .greedy-nav .visible-links > li > a::before { background: #7fd3a4; }
+}
+
+.home-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 680px;
+  overflow: hidden;
+  background: $lab-green-dark;
+
+  img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: 68% 45%; }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background: linear-gradient(180deg, rgba(8, 24, 17, 0.6) 0, rgba(8, 24, 17, 0) 180px), linear-gradient(0deg, rgba(8, 24, 17, 0.88) 0, rgba(8, 24, 17, 0.8) 400px, rgba(8, 24, 17, 0) 620px);
+  }
+}
+
+.home-hero__body { position: relative; z-index: 1; padding-top: 110px; padding-bottom: 40px; }
+
+.projects .home-hero h1 { max-width: 760px; font-size: 38px; font-weight: 800; line-height: 1.04; letter-spacing: -0.03em; color: #fff; }
+.projects .home-hero p { max-width: 520px; margin-top: 24px; font-size: 20px; line-height: 1.5; color: #fff; }
+
+.projects .home-hero .home-hero__buttons { max-width: none; margin-top: 32px; font-size: 16px; }
+
+.home-button {
+  display: inline-block;
+  margin: 0 14px 12px 0;
+  padding: 11px 22px;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  background: #fff;
+  font-weight: 600;
+  text-decoration: none;
+
+  &, &:visited, &:hover { color: $lab-green-dark; }
+  &:hover { background: $lab-green-pale; }
+}
+
+.home-button--outline {
+  background: transparent;
+
+  &, &:visited, &:hover { color: #fff; }
+  &:hover { background: rgba(255, 255, 255, 0.16); }
+}
+
+.home h2 { font-size: 30px; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; color: $lab-ink; }
+
+.home-about {
+  padding-top: 64px;
+  padding-bottom: 48px;
+
+  p { margin-top: 18px; font-size: 17px; line-height: 1.6; color: $lab-muted; }
+  .home-about__lead { font-size: 20px; color: $lab-ink; }
+}
+
+.home-areas { padding-bottom: 72px; }
+
+.area-banner {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 300px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: $lab-green-dark;
+  text-decoration: none;
+
+  img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+  &:hover .area-banner__title { text-decoration: underline; text-underline-offset: 6px; }
+  &:focus-visible { outline: 4px solid #2a6e49; outline-offset: 3px; }
+}
+
+.area-banner__text {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 96px 24px 24px;
+  background: linear-gradient(0deg, rgba(8, 24, 17, 0.9) 0%, rgba(8, 24, 17, 0.74) 45%, rgba(8, 24, 17, 0) 100%);
+}
+
+.area-banner__title, .area-banner__summary { display: block; color: #fff; }
+.area-banner__title { font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
+.area-banner__summary { max-width: 620px; margin-top: 10px; font-size: 17px; line-height: 1.5; }
+
+.home-news { background: $lab-green-pale; }
+.home-news__inner { padding-top: 64px; padding-bottom: 64px; }
+.home-news__head a { display: inline-block; margin: 12px 0 20px; font-size: 17px; font-weight: 600; text-decoration: underline; text-underline-offset: 5px; }
+.home-news ul { border-bottom: 1px solid $lab-line; }
+.home-news li { border-top: 1px solid $lab-line; }
+
+/* These pages end in a pale band, so the footer follows without a white gap */
+.home-page, .blog-page { padding-bottom: 0; }
+.home-page .page__footer, .blog-page .page__footer { margin-top: 0; }
+
+/* Post rows, on the homepage and the blog */
+.post-row { display: block; text-decoration: none; &:hover .post-row__title { color: $lab-green; text-decoration: underline; } }
+.post-row__title { display: block; font-size: 20px; font-weight: 600; line-height: 1.4; color: $lab-ink; }
+.post-row__date { display: block; font-size: 16px; line-height: 1.5; color: $lab-muted; }
+.post-row--news { padding: 20px 0; }
+
+/* Blog */
+.recent-posts {
+  padding-top: 24px;
+  padding-bottom: 56px;
+
+  a { display: block; margin-top: 32px; padding-top: 24px; border-top: 4px solid $lab-green; text-decoration: none; }
+  a:hover .recent-posts__title { color: $lab-green; text-decoration: underline; }
+}
+
+.recent-posts__date, .recent-posts__title, .recent-posts__text { display: block; }
+.recent-posts__date { font-size: 16px; line-height: 1.5; color: $lab-muted; }
+.recent-posts__title { margin-top: 8px; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; color: $lab-ink; }
+.recent-posts__text { margin-top: 12px; font-size: 17px; line-height: 1.55; color: $lab-muted; }
+
+.earlier-posts { background: $lab-green-pale; }
+.projects .earlier-posts__heading { margin-bottom: 28px; font-size: 30px; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; color: $lab-ink; }
+
+/* Single project page */
+.project-head {
+  background: $lab-green;
+
+  h1 { max-width: 900px; margin-top: 12px; font-size: 34px; font-weight: 800; line-height: 1.08; letter-spacing: -0.03em; color: #fff; }
+}
+
+.project-head__body { padding-top: 48px; padding-bottom: 44px; }
+.projects .project-head__status { font-size: 17px; font-weight: 500; line-height: 1.5; color: #fff; }
+.projects .project-head__summary { max-width: 720px; margin-top: 18px; font-size: 19px; line-height: 1.5; color: #fff; }
+
+.project-head--photo {
+  background: $lab-green-dark;
+
+  img { display: block; width: 100%; height: 240px; object-fit: cover; }
+  .project-head__body { padding-top: 32px; }
+}
+
+.project-body { padding-top: 48px; padding-bottom: 56px; }
+
+.project-body__text {
+  p, li { font-size: 18px; line-height: 1.65; color: $lab-ink; }
+  p { margin-bottom: 24px; }
+  ul, ol { margin-bottom: 24px; padding-left: 22px; list-style: disc; }
+  h2, h3 { margin: 40px 0 14px; font-size: 26px; font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; color: $lab-ink; }
+}
+
+.projects .project-body__links { font-size: 16px; }
+
+.project-facts {
+  margin: 24px 0 0;
+  border-bottom: 1px solid $lab-line;
+
+  > div { padding: 18px 0; border-top: 1px solid $lab-line; }
+  dt { margin: 0; font-size: 16px; font-weight: 400; line-height: 1.5; color: $lab-muted; }
+  dd { margin: 4px 0 0; font-size: 17px; font-weight: 500; line-height: 1.5; color: $lab-ink; }
+}
+
+.project-outputs { background: $lab-green-pale; }
+.project-outputs, .project-related { padding-top: 8px; padding-bottom: 56px; }
+.project-outputs li { padding: 20px 0; border-top: 1px solid $lab-line; }
+
+@media (min-width: 768px) {
+  .home-hero { align-items: center; height: 100vh; min-height: 600px; max-height: 860px; }
+  .home-hero::after { background: linear-gradient(180deg, rgba(8, 24, 17, 0.6) 0, rgba(8, 24, 17, 0) 180px), linear-gradient(90deg, rgba(8, 24, 17, 0.86) 0, rgba(8, 24, 17, 0.7) 620px, rgba(8, 24, 17, 0) 1120px); }
+  .home-hero__body { padding-bottom: 64px; }
+  .projects .home-hero h1 { font-size: 58px; }
+  .home h2 { font-size: 40px; }
+
+  .home-about { display: flex; padding-top: 96px; padding-bottom: 72px; }
+  .home-about h2 { flex: 0 0 34%; box-sizing: border-box; padding-right: 48px; }
+  .home-about .home-about__lead { margin-top: 0; }
+
+  .home-areas { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-bottom: 104px; }
+  .area-banner { min-height: 340px; margin: 0; }
+  .area-banner:first-child { grid-column: 1 / -1; min-height: 440px; }
+  .area-banner:first-child .area-banner__title { font-size: 40px; }
+  .area-banner__title { font-size: 27px; }
+  .area-banner__text { padding: 96px 32px 28px; }
+
+  .home-news__inner { display: flex; padding-top: 88px; padding-bottom: 88px; }
+  .home-news__head { flex: 0 0 34%; box-sizing: border-box; padding-right: 48px; }
+  .home-news ul { flex: 1 1 0; min-width: 0; }
+  .post-row { display: flex; align-items: baseline; justify-content: space-between; }
+  .post-row--news { padding: 24px 0; justify-content: flex-start; }
+  .post-row--news .post-row__date { flex: 0 0 160px; }
+  .post-row .post-row__title { flex: 1 1 0; min-width: 0; }
+  .post-row:not(.post-row--news) .post-row__date { flex: 0 0 110px; margin-left: 32px; }
+
+  .recent-posts { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 40px; padding-top: 40px; padding-bottom: 72px; }
+  .projects .earlier-posts__heading { font-size: 40px; }
+
+  .project-head h1 { font-size: 56px; }
+  .project-head__body { padding-top: 88px; padding-bottom: 72px; }
+  .projects .project-head__summary { font-size: 22px; line-height: 1.45; }
+
+  .project-head--photo {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 560px;
+
+    img { position: absolute; top: 0; left: 0; height: 100%; }
+    .project-head__body { position: relative; width: 100%; padding-top: 170px; padding-bottom: 56px; background: linear-gradient(0deg, rgba(8, 24, 17, 0.9) 0%, rgba(8, 24, 17, 0.74) 45%, rgba(8, 24, 17, 0) 100%); }
+  }
+
+  .project-body { display: flex; align-items: flex-start; padding-top: 72px; padding-bottom: 80px; }
+  .project-body__text { flex: 1 1 0; min-width: 0; max-width: 720px; }
+  .project-body__text p, .project-body__text li { font-size: 19px; }
+  .project-facts { flex: 0 0 31%; margin: 0 0 0 auto; }
+  .project-outputs, .project-related { padding-top: 32px; padding-bottom: 72px; }
+}
