@@ -82,34 +82,63 @@ a:hover { color: #1b4d34; }
 <!-- Dropdown nav styles -->
 <style>
 .masthead__menu-item.has-dropdown { position: relative; }
-.masthead__submenu {
+.masthead__menu-item.has-dropdown > a::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-left: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-3px) rotate(45deg);
+}
+#site-nav .masthead__submenu {
   display: none;
-  flex-direction: column;
   position: absolute;
   top: 100%;
   left: 0;
-  background: #fff;
-  border: 1px solid #e0e0e0;
-  border-radius: 4px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
-  min-width: 200px;
   z-index: 200;
-  padding: 0.4em 0;
-  list-style: none;
+  min-width: 230px;
   margin: 0;
+  padding: 8px 0;
+  background: #fff;
+  border: 1px solid #dfe5e1;
+  border-radius: 4px;
+  box-shadow: 0 6px 20px rgba(12,31,22,0.14);
 }
-.masthead__submenu li { display: block; width: 100%; }
-.masthead__menu-item.has-dropdown:hover .masthead__submenu { display: flex; }
-.masthead__submenu li a {
+.masthead__menu-item.has-dropdown:hover > .masthead__submenu,
+.masthead__menu-item.has-dropdown:focus-within > .masthead__submenu { display: block !important; }
+#site-nav .masthead__submenu li { display: block; width: 100%; border: 0; font-weight: 400; }
+#site-nav .masthead__submenu a {
   display: block;
-  padding: 0.45em 1.1em;
-  color: #494e52;
+  margin: 0;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #13231b;
   white-space: nowrap;
-  text-decoration: none;
-  font-size: 0.82em;
-  font-family: inherit;
 }
-.masthead__submenu li a:hover { background: #f5f5f5; color: #000; }
+#site-nav .masthead__submenu a::before { display: none; }
+#site-nav .masthead__submenu a:hover,
+#site-nav .masthead__submenu a:focus { background: #eef3ee; color: #2a6e49; }
+#site-nav .masthead__submenu-group { margin-top: 8px; padding-top: 12px; border-top: 1px solid #dfe5e1; }
+.masthead__submenu-label { display: block; padding: 0 20px 4px; font-size: 14px; line-height: 1.4; color: #4a5a51; }
+
+/* Inside the phone menu the submenu is always open, indented under Research */
+#site-nav .hidden-links .has-dropdown > a::after { display: none; }
+#site-nav .hidden-links .masthead__submenu {
+  display: block;
+  position: static;
+  min-width: 0;
+  padding: 0 0 10px 16px;
+  border: 0;
+  box-shadow: none;
+}
+#site-nav .hidden-links .masthead__submenu-group { margin-top: 0; padding-top: 6px; border-top: 0; }
+@media (max-height: 560px) {
+  #site-nav .hidden-links { max-height: calc(100vh - 90px); overflow-y: auto; }
+}
 </style>
 
 <!-- Project hero -->

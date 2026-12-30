@@ -11,17 +11,20 @@ main:
   - title: "Research"
     url: /research/
     children:
-      - title: "Overview"
+      - title: "Projects"
         url: /research/
-      - title: "Browse by Topic"
-        url: /research/topics/
-      - title: "Browse by Geography"
-        url: /research/geography/
-      - title: "Browse by Status & Date"
-        url: /research/status/
-      - title: "Explore / Filter"
-        url: /research/explore/
-
+      # An entry with "children" and no url becomes a labelled group in the menu
+      - title: "Browse projects"
+        children:
+          - title: "By topic"
+            url: /research/topics/
+          - title: "By geography"
+            url: /research/geography/
+          - title: "By status and date"
+            url: /research/status/
+          # The Explore page still exists. Uncomment to put it back in the menu.
+          # - title: "Explore"
+          #   url: /research/explore/
 
   - title: "Publications"
     url: /publications/
