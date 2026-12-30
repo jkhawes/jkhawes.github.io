@@ -22,9 +22,9 @@ repository               : "jkhawes.github.io"
 author:
   # Biographic information
   avatar           : "../images/profile.jpg"
-  name             : "Hawes Social-Environmental Systems Lab"
+  name             : "Human-Environmental Systems Lab"
   pronouns         : 
-  bio              : "The Hawes Lab studies sustainability, resilience, and justice in coupled natural-human systems."
+  bio              : "The Hawes Lab studies sustainability, resilience, and justice in coupled human-environmental systems."
   location         : "Laramie, WY, USA"
   employer         : "University of Wyoming"
   uri              : # URL

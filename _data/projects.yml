@@ -112,8 +112,8 @@ projects:
       - "Luc Alaerts, Roberta Barr, Anna Barrero, Amy Brooks, Magnus Fröhling, Oliver Heidrich, Antti Jukka, Manish Kumar, Josh Manley, Prachi Ugle, Karel Van Acker, Stijn van Ewijk, Dominik Wiedenhofer"
     outputs:
       - label: "Stylized facts for the circular economy: A knowledge synthesis"
-        citation: "Pauliuk, S., et al. (in preparation). Journal of Industrial Ecology."
-        url: ""
+        citation: "Pauliuk, S., Galychyn, O., Hawkin, J., Hawes, J. K., et al. (2026). SSRN [preprint]."
+        url: "https://doi.org/10.2139/ssrn.7028698"
 
   - id: glo-force
     title: "GLO-FORCE: Urban Food Systems Resilience"
@@ -381,9 +381,10 @@ projects:
     year_start: 2025
     year_end: null
     group: "Smart Rural Places"
-    sponsor: "Center for Rural Community Resilience and Innovation (CRCRI), University of Wyoming"
+    sponsor: "University of Wyoming SEaSON and Center for Rural Community Resilience and Innovation (CRCRI)"
     funders:
-      - "Center for Rural Community Resilience and Innovation (CRCRI), University of Wyoming"
+      - "University of Wyoming SEaSON (pilot funding)"
+      - "Center for Rural Community Resilience and Innovation (CRCRI), University of Wyoming (startup funding)"
     topics:
       - rural-communities
       - smart-technology
@@ -413,7 +414,7 @@ projects:
       - "Dr. Jian Gong"
     outputs:
       - label: "PANDA: A lightweight digital twin framework for smart parking management"
-        citation: "Njoku, Shukla, Katariya, Hossain & Hawes (2026). ASCE i3CE 2026, Songdo, South Korea."
+        citation: "Njoku, Shukla, Katariya, Hossain, Hawes, Gong & Hamerlinck (accepted). ASCE i3CE 2026, Songdo, South Korea."
         url: ""
 
   - id: sovi-wildfire-wyoming
@@ -503,7 +504,7 @@ projects:
     group: "Smart Rural Places"
     sponsor: "Wyoming Institute for Humanities Research (Humanities for AI Seed Grant)"
     funders:
-      - "Wyoming Institute for Humanities Research (Humanities for AI Seed Grant, $10,000)"
+      - "Wyoming Institute for Humanities Research (Humanities for AI Seed Grant)"
     topics:
       - artificial-intelligence
       - rural-communities
@@ -519,7 +520,7 @@ projects:
         - "Wyoming"
     short_description: "Wyoming is rapidly becoming a testing ground for AI infrastructure — data centers, smart agriculture, AI-assisted governance — yet rural residents have had little say in how these technologies arrive or what they displace. This project surveys Wyomingites' understanding of and concerns about AI, using speculative narratives and mixed methods to surface authentic community perspectives and build an evidence base for human-centered, rural-values-aligned AI development across the state."
     hes_contributors:
-      - "Dr. Jake Hawes (Co-PI)"
+      - "Dr. Jake Hawes (PI)"
       - "Dr. Vanessa Lueck"
     collaborators:
       - "Dr. Brandon Gellis (University of Wyoming)"

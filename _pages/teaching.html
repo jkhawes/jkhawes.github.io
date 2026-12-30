@@ -22,8 +22,10 @@ permalink: /teaching/
         <p class="course__code">{{ course.code }}</p>
         <h2>{{ course.title }}</h2>
         <p>{{ course.description }}</p>
+        {% if course.outcomes %}
         <h3>What students learn to do</h3>
         <ul>{% for outcome in course.outcomes %}<li>{{ outcome }}</li>{% endfor %}</ul>
+        {% endif %}
       </div>
       <div class="course__side">
         <dl>{% for item in course.details %}<div><dt>{{ item.label }}</dt><dd>{{ item.value }}</dd></div>{% endfor %}</dl>

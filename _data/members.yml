@@ -9,7 +9,7 @@ pi:
   name: "Jason ‘Jake’ Hawes"
   role: "Assistant Professor, School of Computing and Haub School of Environment and Natural Resources"
   photo: /images/people/jake-hawes.jpg
-  bio: "Jake's research deploys mixed methods and interdisciplinary analysis to model coupled natural-human systems across scales. His recent and ongoing work includes exploring the relationship between natural hazards and community adaptive capacity, understanding the role of urban agriculture in future cities via industrial ecology and spatial science, and improving models of infrastructure system resilience."
+  bio: "Jake's research deploys mixed methods and interdisciplinary analysis to model coupled human-environmental systems across scales. His recent and ongoing work includes exploring the relationship between natural hazards and community adaptive capacity, understanding the role of urban agriculture in future cities via industrial ecology and spatial science, and improving models of infrastructure system resilience."
   cv: /files/hawes_cv.pdf
 
 current:
@@ -27,7 +27,7 @@ current:
     photo: /images/people/ismail-hossain.jpg
     preview: "Ismail's thesis examines digital-twin readiness in small cities, using Laramie and Afton, Wyoming, as case studies to evaluate whether smaller communities possess the spatial data infrastructure and institutional capacity needed to adopt advanced spatial technologies equitably."
     bio: "Before joining UW, he studied Urban Planning, graduating first in a class of 55. He also brings nearly three years of industry experience as a Software Development Engineer in Test and co-founded NextHunger, a small IT firm. His research interests include GeoAI and Machine Learning, Digital Twins, Transportation Planning, Urban Informatics, Smart and Resilient Communities, and Human–environment interactions. He plans to pursue doctoral studies in Summer/Fall 2027."
-    recent_work: "Njoku, J. N., Shukla, D., Katariya, V., Hossain, M. I., & Hawes, J. K. (2026). PANDA: A lightweight digital twin framework for smart parking management. In <em>Proceedings of the ASCE International Conference on Computing in Civil Engineering (i3CE 2026)</em>. Songdo, South Korea."
+    recent_work: "Njoku, J. N., Shukla, D., Katariya, V., Hossain, M. I., Hawes, J. K., Gong, J., & Hamerlinck, J. D. (accepted). PANDA: A lightweight digital twin framework for smart parking management. In <em>Proceedings of the ASCE International Conference on Computing in Civil Engineering (i3CE 2026)</em>. Songdo, South Korea."
     email: mhossa14@uwyo.edu
     links:
       - label: LinkedIn
@@ -48,6 +48,16 @@ current:
         url: https://www.linkedin.com/in/sandip-pantha/
       - label: ORCID
         url: https://orcid.org/0009-0003-2964-2373
+
+  - name: "Hannah Jackim"
+    role: "MS Student, Environment, Natural Resources, and Society"
+    preview: "Jake co-chairs Hannah's graduate committee, which began in Fall 2026."
+    bio: ""
+
+  - name: "Kawa Memo"
+    role: "Master's Student"
+    preview: "Jake co-chairs Kawa's graduate committee, which began in Fall 2026."
+    bio: ""
 
 alumni:
 

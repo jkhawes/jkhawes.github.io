@@ -1,5 +1,6 @@
 # Courses on the teaching page (/teaching/), in the order shown.
 #   details:   label and value pairs for the side panel
+#   outcomes:  what students learn to do (optional)
 #   syllabus:  a PDF in /files/ (optional)
 
 - code: "ENR 5100"
@@ -13,16 +14,27 @@
     - "Develop and deliver clear, audience-appropriate written, oral, and digital communications"
   details:
     - label: "Term"
-      value: "Fall 2025"
+      value: "Fall 2025, Fall 2026"
     - label: "School"
       value: "Haub School of Environment & Natural Resources"
     - label: "Credits"
       value: "3"
     - label: "Format"
-      value: "Asynchronous online (Block 2, 8 weeks)"
+      value: "Asynchronous online"
     - label: "Level"
       value: "Graduate"
   syllabus: /files/ENR5100_syllabus_Fa25.pdf
+
+- code: "GIST 5790"
+  title: "Human-Environment Systems Modeling & Analysis"
+  description: "This 10-week survey course begins with systems thinking, moves on to a survey of human-environment systems modeling, and finishes with a deep dive on agent-based modeling."
+  details:
+    - label: "Term"
+      value: "Fall 2026"
+    - label: "Format"
+      value: "10-week survey course (special topics)"
+    - label: "Level"
+      value: "Graduate"
 
 - code: "GIST 5220"
   title: "Spatial Modeling & Data Analysis"

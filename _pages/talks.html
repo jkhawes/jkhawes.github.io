@@ -3,7 +3,7 @@ layout: default
 title: "Talks and Presentations"
 permalink: /talks/
 ---
-{% comment %} Built from the files in _talks. Underline mentees in "authors" with <u>Name</u>. {% endcomment %}
+{% comment %} Built from the files in _talks and _data/organized_sessions.yml. Underline mentees in "authors" with <u>Name</u>. {% endcomment %}
 {% include base_path %}
 {% assign talks = site.talks | sort: "date" | reverse %}
 {% assign years = talks | group_by_exp: "t", "t.date | date: '%Y'" %}
@@ -39,5 +39,22 @@ permalink: /talks/
       </ul>
     </section>
     {% endfor %}
+
+    {% if site.data.organized_sessions %}
+    <section class="by-year__group">
+      <h2>Organized sessions</h2>
+      <ul>
+        {% for session in site.data.organized_sessions %}
+        <li class="by-year__talk">
+          <div>
+            <p class="by-year__title">{{ session.title }}</p>
+            <p class="by-year__venue">{{ session.venue }}</p>
+          </div>
+          <span class="by-year__kind">{{ session.role }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
   </div>
 </main>

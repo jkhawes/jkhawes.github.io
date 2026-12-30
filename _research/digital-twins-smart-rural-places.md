@@ -3,7 +3,7 @@ title: "Digital Twins for Smart Rural Places"
 status: active
 year_start: 2025
 year_end: null
-sponsor: "Center for Rural Community Resilience and Innovation (CRCRI), University of Wyoming"
+sponsor: "University of Wyoming SEaSON and Center for Rural Community Resilience and Innovation (CRCRI)"
 topics:
   - rural-communities
   - smart-technology
@@ -28,10 +28,11 @@ collaborators:
   - "Dr. Jeff Hamerlinck"
   - "Dr. Jian Gong"
 funders:
-  - "Center for Rural Community Resilience and Innovation (CRCRI), University of Wyoming"
+  - "University of Wyoming SEaSON (pilot funding)"
+  - "Center for Rural Community Resilience and Innovation (CRCRI), University of Wyoming (startup funding)"
 outputs:
   - label: "PANDA: A lightweight digital twin framework for smart parking management"
-    citation: "Njoku, Shukla, Katariya, Hossain & Hawes (2026). ASCE i3CE 2026, Songdo, South Korea."
+    citation: "Njoku, Shukla, Katariya, Hossain, Hawes, Gong & Hamerlinck (accepted). ASCE i3CE 2026, Songdo, South Korea."
     url: ""
 header:
   overlay_image:
@@ -45,4 +46,4 @@ In both communities, real-time data streams to the SEaSON platform — the Unive
 
 The social science component is equally central. Working within a Responsible Research and Innovation (RRI) framework, the team conducts community workshops and stakeholder interviews to understand questions, concerns, and aspirations about data-driven planning tools in rural contexts. The goal is to ensure that the technology being developed is not only technically sound but genuinely desired and trusted by the communities it is meant to serve.
 
-The two-community pilot positions the project for a future NSF Smart & Connected Communities grant, which would expand the framework to additional Wyoming communities and infrastructure domains. The broader vision is an open, adaptable toolkit for rural digital twin development — transferable to transportation, utilities, public safety, and other domains across the rural West.
+The broader vision is an open, adaptable toolkit for rural digital twin development — transferable to transportation, utilities, public safety, and other domains across the rural West.

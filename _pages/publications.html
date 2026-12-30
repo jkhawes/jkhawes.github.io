@@ -4,19 +4,23 @@ title: "Publications"
 permalink: /publications/
 ---
 {% comment %}
-  Built from the files in _publications. The three most recent papers are featured.
+  Built from the files in _publications. The three most recent papers with a link are featured.
+  Papers with "category: preprints" are listed under Preprints, not by year.
   To choose them yourself, add "featured: true" to exactly the papers you want.
 {% endcomment %}
 {% include base_path %}
-{% assign papers = site.publications | sort: "date" | reverse %}
+{% assign all = site.publications | sort: "date" | reverse %}
+{% assign preprints = all | where: "category", "preprints" %}
+{% assign papers = all | where_exp: "p", "p.category != 'preprints'" %}
+{% assign linked = papers | where_exp: "p", "p.paperurl" %}
 {% assign chosen = papers | where: "featured", true %}
-{% if chosen.size == 0 %}{% assign chosen = papers | slice: 0, 3 %}{% endif %}
+{% if chosen.size == 0 %}{% assign chosen = linked | slice: 0, 3 %}{% endif %}
 {% assign years = papers | group_by_exp: "p", "p.date | date: '%Y'" %}
 
 <main class="projects">
   <header class="projects__intro projects__wrap">
     <h1>Publications</h1>
-    <p>{{ papers.size }} publications, listed by year. <a href="{{ site.author.googlescholar }}" target="_blank">See the full profile on Google Scholar</a></p>
+    <p>{{ papers.size }} publications, listed by year{% if preprints.size > 0 %}, and {{ preprints.size }} preprints{% endif %}. <a href="{{ site.author.googlescholar }}" target="_blank">See the full profile on Google Scholar</a></p>
   </header>
 
   <section class="featured-papers">
@@ -35,6 +39,21 @@ permalink: /publications/
   </section>
 
   <div class="by-year projects__wrap">
+    {% if preprints.size > 0 %}
+    <section class="by-year__group">
+      <h2>Preprints</h2>
+      <ul>
+        {% for paper in preprints %}
+        {% assign authors = paper.citation | split: ', &quot;' | first | strip | replace: "Jason Hawes", "<strong>Jason Hawes</strong>" %}
+        <li>
+          <p class="by-year__title"><a href="{{ paper.paperurl }}" target="_blank">{{ paper.title }}</a></p>
+          <p class="by-year__authors">{{ authors }}</p>
+          <p class="by-year__venue">{{ paper.venue }}</p>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
     {% for year in years %}
     <section class="by-year__group">
       <h2>{{ year.name }}</h2>

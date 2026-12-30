@@ -21,8 +21,8 @@ collaborators:
 funders: []
 outputs:
   - label: "Stylized facts for the circular economy: A knowledge synthesis"
-    citation: "Pauliuk, S., et al. (in preparation). Journal of Industrial Ecology."
-    url: ""
+    citation: "Pauliuk, S., Galychyn, O., Hawkin, J., Hawes, J. K., et al. (2026). SSRN [preprint]."
+    url: "https://doi.org/10.2139/ssrn.7028698"
 header:
   overlay_image:
 ---
@@ -31,4 +31,4 @@ The circular economy literature has grown rapidly over the past decade, but its 
 
 Working across an international consortium of circular economy researchers, the project reviewed the CE literature and synthesized its findings into a structured set of stylized facts covering material flows, governance, economic dynamics, and social dimensions of circularity. The process involved iterative expert deliberation to distinguish well-supported claims from those that are plausible but insufficiently evidenced.
 
-The resulting knowledge synthesis, led by Stefan Pauliuk and co-authored by 25 researchers across Europe and North America, is in preparation for the Journal of Industrial Ecology. The work is intended to serve as a living reference for the field — giving policymakers a credible foundation for CE strategy and giving researchers a map of where the evidence is strong, where it is thin, and where productive disagreement remains.
+The resulting knowledge synthesis, led by Stefan Pauliuk and co-authored by 25 researchers across Europe and North America, is available as a preprint (June 2026). The work is intended to serve as a living reference for the field — giving policymakers a credible foundation for CE strategy and giving researchers a map of where the evidence is strong, where it is thin, and where productive disagreement remains.

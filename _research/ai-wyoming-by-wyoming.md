@@ -15,12 +15,12 @@ geography:
   regions:
     - "Wyoming"
 hes_contributors:
-  - "Dr. Jake Hawes (Co-PI)"
+  - "Dr. Jake Hawes (PI)"
   - "Dr. Vanessa Lueck"
 collaborators:
   - "Dr. Brandon Gellis (University of Wyoming)"
 funders:
-  - "Wyoming Institute for Humanities Research (Humanities for AI Seed Grant, $10,000)"
+  - "Wyoming Institute for Humanities Research (Humanities for AI Seed Grant)"
 outputs:
   - label: "Wyoming's AI infrastructure context and rural resident perspectives: A mixed-methods study"
     citation: "Hawes, Lueck & Gellis (planned). Journal TBD."
@@ -38,4 +38,4 @@ This project is designed to change that. Using a student-supported mixed-methods
 
 The speculative narrative approach is adapted from scenario planning and futures research, providing a way to surface values-laden concerns that standard survey instruments often miss. Narratives explore dimensions including the convenience and invisibility of AI in daily tools; economic opportunities versus ecological costs from data center infrastructure; trust in non-local corporations; and identity-based questions about what kinds of technological futures are consistent with Wyoming rural life.
 
-Findings will be synthesized into resident profiles, future narratives, and a policy-oriented white paper providing pilot data for larger external grant applications — including NSF Smart & Connected Communities, USDA NIFA AI in agricultural and food systems, and Rural Business Development Grants. The project is designed to position UW as a hub for scalable, community-engaged rural AI research that centers the people most affected by the technology's arrival.
+Findings will be synthesized into resident profiles, future narratives, and a policy-oriented white paper. The project is designed to position UW as a hub for scalable, community-engaged rural AI research that centers the people most affected by the technology's arrival.

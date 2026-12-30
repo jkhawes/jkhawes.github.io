@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /
-title: "Hawes Social-Environmental Systems Research Group"
+title: "Human-Environmental Systems Lab"
 body_class: home
 redirect_from:
   - /about/
@@ -16,7 +16,7 @@ redirect_from:
 <img src="{{ base_path }}/images/projects/smoke-tourism.jpg" srcset="{{ base_path }}/images/projects/smoke-tourism-900.jpg 900w, {{ base_path }}/images/projects/smoke-tourism.jpg 1920w" sizes="100vw" alt="The snow-covered Teton Range under a blue sky">
 <div class="home-hero__body projects__wrap">
 <h1>Human-Environmental Systems Lab</h1>
-<p>We study sustainability, resilience, and justice in coupled natural-human systems at the University of Wyoming.</p>
+<p>We study sustainability, resilience, and justice in coupled human-environmental systems at the University of Wyoming.</p>
 <p class="home-hero__buttons"><a class="home-button" href="{{ base_path }}/research/">See our projects</a><a class="home-button home-button--outline" href="{{ base_path }}/lab-members/">Meet the team</a></p>
 </div>
 </section>
