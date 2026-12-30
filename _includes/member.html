@@ -1,0 +1,23 @@
+{% assign m = include.person %}
+<article class="member{% unless m.photo %} member--no-photo{% endunless %}">
+  {% if m.photo %}<img class="member__photo" src="{{ base_path }}{{ m.photo }}" alt="{{ m.name }}" loading="lazy">{% endif %}
+  <div class="member__text">
+    <h3>{{ m.name }}</h3>
+    <p class="member__role">{{ m.role }}</p>
+    <p>{{ m.preview }}</p>
+    {% if m.bio != "" or m.recent_work %}
+    <details class="member__more">
+      <summary><span class="member__open">{% if m.bio != "" %}Read full bio{% else %}See recent work{% endif %}<span class="visually-hidden"> : {{ m.name }}</span></span><span class="member__close">Show less<span class="visually-hidden"> about {{ m.name }}</span></span></summary>
+      {% if m.bio != "" %}<p>{{ m.bio }}</p>{% endif %}
+      {% if m.recent_work %}<p class="member__work"><strong>Recent work</strong><br>{{ m.recent_work }}</p>{% endif %}
+    </details>
+    {% endif %}
+    {% if m.email or m.links or m.cv %}
+    <p class="member__links">
+      {% if m.cv %}<a href="{{ base_path }}{{ m.cv }}" target="_blank">View CV</a>{% endif %}
+      {% if m.email %}<a href="mailto:{{ m.email }}">{{ m.email }}</a>{% endif %}
+      {% for link in m.links %}<a href="{{ link.url }}" target="_blank">{{ link.label }}</a>{% endfor %}
+    </p>
+    {% endif %}
+  </div>
+</article>

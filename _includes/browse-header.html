@@ -1,0 +1,10 @@
+{% comment %} Shared top of the three browse pages. Pass current ("topic", "geography" or "status") and intro. {% endcomment %}
+<header class="browse-header projects__wrap">
+  <h1>Browse projects</h1>
+  <p>{{ include.intro }}</p>
+  <nav class="browse-tabs" aria-label="Browse projects by">
+    <a href="{{ base_path }}/research/topics/"{% if include.current == "topic" %} aria-current="page"{% endif %}>Topic</a>
+    <a href="{{ base_path }}/research/geography/"{% if include.current == "geography" %} aria-current="page"{% endif %}>Geography</a>
+    <a href="{{ base_path }}/research/status/"{% if include.current == "status" %} aria-current="page"{% endif %}>Status and date</a>
+  </nav>
+</header>

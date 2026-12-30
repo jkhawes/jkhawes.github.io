@@ -1,147 +1,54 @@
 ---
-layout: archive
+layout: default
 title: "Publications"
 permalink: /publications/
-author_profile: false
 ---
+{% comment %}
+  Built from the files in _publications. The three most recent papers are featured.
+  To choose them yourself, add "featured: true" to exactly the papers you want.
+{% endcomment %}
+{% include base_path %}
+{% assign papers = site.publications | sort: "date" | reverse %}
+{% assign chosen = papers | where: "featured", true %}
+{% if chosen.size == 0 %}{% assign chosen = papers | slice: 0, 3 %}{% endif %}
+{% assign years = papers | group_by_exp: "p", "p.date | date: '%Y'" %}
 
-<style>
-.gs-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 1.5rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid #e0e0e0;
-}
-.gs-scholar-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  color: #1a73e8;
-  font-size: 0.9rem;
-  text-decoration: none;
-  font-weight: 500;
-}
-.gs-scholar-link:hover { text-decoration: underline; }
-.gs-pub-count {
-  font-size: 0.85rem;
-  color: #777;
-}
-.gs-section-heading {
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: #202124;
-  margin: 1.5rem 0 0.5rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 2px solid #e8eaed;
-  letter-spacing: 0.01em;
-}
-.gs-pub-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-.gs-pub-item {
-  display: grid;
-  grid-template-columns: 3rem 1fr;
-  gap: 0 0.75rem;
-  padding: 0.85rem 0;
-  border-bottom: 1px solid #f1f3f4;
-}
-.gs-pub-item:last-child { border-bottom: none; }
-.gs-year {
-  font-size: 0.82rem;
-  color: #9aa0a6;
-  padding-top: 3px;
-  text-align: right;
-  font-weight: 500;
-}
-.gs-title {
-  font-size: 0.95rem;
-  font-weight: 500;
-  margin-bottom: 0.18rem;
-  line-height: 1.4;
-}
-.gs-title a {
-  color: #1a0dab;
-  text-decoration: none;
-}
-.gs-title a:hover { text-decoration: underline; }
-.gs-title span { color: #202124; }
-.gs-authors {
-  font-size: 0.83rem;
-  color: #5f6368;
-  margin-bottom: 0.12rem;
-  line-height: 1.4;
-}
-.gs-authors strong { color: #202124; font-weight: 600; }
-.gs-venue {
-  font-size: 0.83rem;
-  color: #188038;
-  font-style: italic;
-}
-</style>
+<main class="projects">
+  <header class="projects__intro projects__wrap">
+    <h1>Publications</h1>
+    <p>{{ papers.size }} publications, listed by year. <a href="{{ site.author.googlescholar }}" target="_blank">See the full profile on Google Scholar</a></p>
+  </header>
 
-{% assign total_pubs = site.publications | size %}
+  <section class="featured-papers">
+    <div class="projects__wrap">
+      <h2>{% if chosen.first.featured %}Featured{% else %}Most recent{% endif %}</h2>
+      <div class="featured-papers__list">
+        {% for paper in chosen %}
+        <a href="{{ paper.paperurl }}" target="_blank">
+          <span class="featured-papers__venue">{{ paper.venue }}, {{ paper.date | date: "%Y" }}</span>
+          <span class="featured-papers__title">{{ paper.title }}</span>
+          <span class="featured-papers__more">Read the paper</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
 
-<div class="gs-header">
-  {% if site.author.googlescholar %}
-  <a class="gs-scholar-link" href="{{ site.author.googlescholar }}" target="_blank">
-    View full profile on Google Scholar &rarr;
-  </a>
-  {% endif %}
-  <span class="gs-pub-count">{{ total_pubs }} publications</span>
-</div>
-
-{% if site.publication_category %}
-  {% for category in site.publication_category %}
-    {% assign cat_pubs = site.publications | where: "category", category[0] | sort: "date" | reverse %}
-    {% if cat_pubs.size > 0 %}
-      <h2 class="gs-section-heading">{{ category[1].title }}</h2>
-      <ul class="gs-pub-list">
-        {% for post in cat_pubs %}
-          {% assign authors_raw = post.citation | split: ', &quot;' | first | strip %}
-          {% assign authors_highlighted = authors_raw | replace: "Jason Hawes", '<strong>Jason Hawes</strong>' | replace: "Jake Hawes", '<strong>Jake Hawes</strong>' %}
-          <li class="gs-pub-item">
-            <div class="gs-year">{{ post.date | date: "%Y" }}</div>
-            <div>
-              <div class="gs-title">
-                {% if post.paperurl %}<a href="{{ post.paperurl }}" target="_blank">{{ post.title }}</a>{% else %}<span>{{ post.title }}</span>{% endif %}
-              </div>
-              {% if authors_raw != "" %}
-              <div class="gs-authors">{{ authors_highlighted }}</div>
-              {% endif %}
-              {% if post.venue %}
-              <div class="gs-venue">{{ post.venue }}</div>
-              {% endif %}
-            </div>
-          </li>
+  <div class="by-year projects__wrap">
+    {% for year in years %}
+    <section class="by-year__group">
+      <h2>{{ year.name }}</h2>
+      <ul>
+        {% for paper in year.items %}
+        {% assign authors = paper.citation | split: ', &quot;' | first | strip | replace: "Jason Hawes", "<strong>Jason Hawes</strong>" | replace: "Jake Hawes", "<strong>Jake Hawes</strong>" %}
+        <li>
+          <p class="by-year__title">{% if paper.paperurl %}<a href="{{ paper.paperurl }}" target="_blank">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</p>
+          <p class="by-year__authors">{{ authors }}</p>
+          <p class="by-year__venue">{{ paper.venue }}</p>
+        </li>
         {% endfor %}
       </ul>
-    {% endif %}
-  {% endfor %}
-{% else %}
-  <ul class="gs-pub-list">
-    {% for post in site.publications reversed %}
-      {% assign authors_raw = post.citation | split: ', &quot;' | first | strip %}
-      {% assign authors_highlighted = authors_raw | replace: "Jason Hawes", '<strong>Jason Hawes</strong>' | replace: "Jake Hawes", '<strong>Jake Hawes</strong>' %}
-      <li class="gs-pub-item">
-        <div class="gs-year">{{ post.date | date: "%Y" }}</div>
-        <div>
-          <div class="gs-title">
-            {% if post.paperurl %}<a href="{{ post.paperurl }}" target="_blank">{{ post.title }}</a>{% else %}<span>{{ post.title }}</span>{% endif %}
-          </div>
-          {% if authors_raw != "" %}
-          <div class="gs-authors">{{ authors_highlighted }}</div>
-          {% endif %}
-          {% if post.venue %}
-          <div class="gs-venue">{{ post.venue }}</div>
-          {% endif %}
-        </div>
-      </li>
+    </section>
     {% endfor %}
-  </ul>
-{% endif %}
+  </div>
+</main>

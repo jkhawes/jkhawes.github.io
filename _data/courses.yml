@@ -1,0 +1,48 @@
+# Courses on the teaching page (/teaching/), in the order shown.
+#   details:   label and value pairs for the side panel
+#   syllabus:  a PDF in /files/ (optional)
+
+- code: "ENR 5100"
+  title: "Foundations of Environment, Natural Resources, & Society"
+  description: "This graduate course, required of students in the MS Environment, Natural Resources, and Society (ENRS) program, builds the conceptual and interdisciplinary foundations for engaging with complex environmental and natural resource challenges. Students develop a shared language for navigating the diverse paradigms, values, and ways of knowing that stakeholders bring to environmental issues — and practice applying that toolkit through case studies, collaborative problem-solving, and professional communication."
+  outcomes:
+    - "Synthesize knowledge across ecological, social, legal, and economic disciplines to address complex ENRS challenges"
+    - "Evaluate interconnections between ecological, social, economic, political, and legal systems"
+    - "Employ technical and analytical skills (e.g., policy analysis, impact assessment) to support decision-making"
+    - "Facilitate collaborative problem-solving across diverse perspectives"
+    - "Develop and deliver clear, audience-appropriate written, oral, and digital communications"
+  details:
+    - label: "Term"
+      value: "Fall 2025"
+    - label: "School"
+      value: "Haub School of Environment & Natural Resources"
+    - label: "Credits"
+      value: "3"
+    - label: "Format"
+      value: "Asynchronous online (Block 2, 8 weeks)"
+    - label: "Level"
+      value: "Graduate"
+  syllabus: /files/ENR5100_syllabus_Fa25.pdf
+
+- code: "GIST 5220"
+  title: "Spatial Modeling & Data Analysis"
+  description: "This course explores advanced spatial modeling concepts and techniques that go beyond basic GIS — including raster modeling, hybrid vector/raster approaches, and geocomputational methods. Students engage with both practical and theoretical dimensions of spatial analysis, with attention to uncertainty, scale, and error. The course covers spatial point pattern analysis, interpolation, spatial regression, 3D visualization, raster analysis, space-time analysis, and spatial analysis in GEE, Python, and R, culminating in a partner-driven research project."
+  outcomes:
+    - "Explain how complex spatial models can be applied to environmental and social problems"
+    - "Plan, design, and implement a spatial analysis project using appropriate methods"
+    - "Assess the validity, uncertainty, and sensitivity of model results"
+    - "Apply concepts of distance, adjacency, interaction, and neighborhood in spatial analysis"
+  details:
+    - label: "Term"
+      value: "Spring 2026"
+    - label: "School"
+      value: "School of Computing"
+    - label: "Credits"
+      value: "3"
+    - label: "Format"
+      value: "HyFlex hybrid (in-person & asynchronous online)"
+    - label: "Meets"
+      value: "Tue/Thu 9:35–10:50 AM, ENGR 2109"
+    - label: "Level"
+      value: "Graduate"
+  syllabus: /files/GIST5220_syllabus_Sp26.pdf

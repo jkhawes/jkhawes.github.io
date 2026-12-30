@@ -1,0 +1,10 @@
+{% comment %} One project in a list. Pass project, and optionally detail to replace the summary line. {% endcomment %}
+<li>
+  <a class="project-row" href="{{ base_path }}/research/{{ include.project.id }}/">
+    <span class="project-row__text">
+      <span class="project-row__title">{{ include.project.banner_title | default: include.project.title }}</span>
+      <span class="project-row__summary">{{ include.detail | default: include.project.summary }}</span>
+    </span>
+    <span class="project-row__status project-row__status--{{ include.project.status }}">{% if include.project.status == 'seeking-funding' %}Seeking funding{% else %}{{ include.project.status | capitalize }}{% endif %}</span>
+  </a>
+</li>

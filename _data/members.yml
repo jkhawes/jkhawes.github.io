@@ -1,0 +1,67 @@
+# People on the lab members page (/lab-members/).
+#   preview:  always visible
+#   bio:      the rest of the bio, opened with "Read full bio"
+#   photo:    a square image, about 520 px, in /images/people/
+#   cv:       optional, for example /files/lueck_cv.pdf (adds a "View CV" button)
+# To make someone an alum, move their entry from "current" to "alumni".
+
+pi:
+  name: "Jason ‘Jake’ Hawes"
+  role: "Assistant Professor, School of Computing and Haub School of Environment and Natural Resources"
+  photo: /images/people/jake-hawes.jpg
+  bio: "Jake's research deploys mixed methods and interdisciplinary analysis to model coupled natural-human systems across scales. His recent and ongoing work includes exploring the relationship between natural hazards and community adaptive capacity, understanding the role of urban agriculture in future cities via industrial ecology and spatial science, and improving models of infrastructure system resilience."
+  cv: /files/hawes_cv.pdf
+
+current:
+
+  - name: "Vanessa Lueck, PhD"
+    role: "Postdoctoral Research Associate"
+    photo: /images/people/vanessa-lueck.jpg
+    preview: "Vanessa works on natural/critical infrastructure, natural resource management (primarily water), hazard and risk governance, rural resilience, system modeling, community-based participatory research and innovative solutions."
+    bio: "She recently moved from the Pacific Institute for Climate Solutions where she worked on the Living with Water project. In the Living with Water project, she focused on the role of values and Indigenous knowledges, nature-based solutions, and innovative governance solutions to drive local sustainable coastal climate adaptation processes. She has been active in governance and sustainability at all scales ranging from local health care policy implementation to international climate change conferences and marine awareness for the maritime industry."
+    recent_work: "Lueck, V., Lokman, K., Low, M., & Doyon, A. (2026). The value of values: Rethinking flood adaptation practices. <em>Environmental Science & Policy</em>, 179, 104385."
+    email: vlueck@uwyo.edu
+
+  - name: "Md. Ismail Hossain"
+    role: "Graduate Research Assistant (MS), Geospatial Information Science & Technology"
+    photo: /images/people/ismail-hossain.jpg
+    preview: "Ismail's thesis examines digital-twin readiness in small cities, using Laramie and Afton, Wyoming, as case studies to evaluate whether smaller communities possess the spatial data infrastructure and institutional capacity needed to adopt advanced spatial technologies equitably."
+    bio: "Before joining UW, he studied Urban Planning, graduating first in a class of 55. He also brings nearly three years of industry experience as a Software Development Engineer in Test and co-founded NextHunger, a small IT firm. His research interests include GeoAI and Machine Learning, Digital Twins, Transportation Planning, Urban Informatics, Smart and Resilient Communities, and Human–environment interactions. He plans to pursue doctoral studies in Summer/Fall 2027."
+    recent_work: "Njoku, J. N., Shukla, D., Katariya, V., Hossain, M. I., & Hawes, J. K. (2026). PANDA: A lightweight digital twin framework for smart parking management. In <em>Proceedings of the ASCE International Conference on Computing in Civil Engineering (i3CE 2026)</em>. Songdo, South Korea."
+    email: mhossa14@uwyo.edu
+    links:
+      - label: LinkedIn
+        url: https://www.linkedin.com/in/ismailtimes/
+      - label: Website
+        url: https://ismailtimes.weebly.com/
+      - label: GitHub
+        url: https://github.com/IsmailTimes
+
+  - name: "Sandip Pantha"
+    role: "Graduate Research Assistant (MS), Geographic Information Science & Technology / Environment & Natural Resources"
+    photo: /images/people/sandip-pantha.jpg
+    preview: "Sandip is a master's student at the University of Wyoming pursuing a dual major in Geographic Information Science and Technology (GIST) and Environment and Natural Resources (ENRS). His research focuses on the intersection of social vulnerability, climate risk, and geospatial analysis, with a particular interest in wildfire risk, environmental hazards, and community resilience."
+    bio: "His current thesis examines the geography of social vulnerability and wildfire risk across Wyoming using spatial analysis and socio-environmental indicators. Before joining UW, he completed a Bachelor of Science in Forestry at Tribhuvan University, Nepal, and worked on several interdisciplinary research projects related to climate change vulnerability, flood-induced migration, and urban water security in Nepal. His technical interests include GIS, remote sensing, Google Earth Engine, R, and spatial data science for environmental decision-making. He is interested in future PhD opportunities related to climate adaptation, socio-environmental systems, geospatial modeling, and applied GIS research."
+    email: spantha@uwyo.edu
+    links:
+      - label: LinkedIn
+        url: https://www.linkedin.com/in/sandip-pantha/
+      - label: ORCID
+        url: https://orcid.org/0009-0003-2964-2373
+
+alumni:
+
+  - name: "Nolan Reitz"
+    role: "School of Computing Undergraduate Research Experience Fellow — BS, Computer Engineering, University of Wyoming (Expected May 2028)"
+    preview: "Nolan joined the lab as a School of Computing Undergraduate Research Experience (URE) fellow while working on his BS in Computer Engineering at UW. His fellowship work examined the reproducibility, representativity, and transparency of supervised machine learning models in industrial ecology research — contributing to a growing conversation about methodological standards at the intersection of ML and sustainability science."
+    bio: "His technical interests include the University Rover Challenge, Python, Java, C++, and physical computing. He is interested in future internship opportunities related to robotics, hardware integration, or programming."
+    recent_work: "Rankin, K. H., Donati, F., Tu, Q., Ward-Bond, J., Reitz, N., Hiser, B., et al. (2026). A call to ensure reproducibility of machine learning applications in industrial ecology. <em>ResearchSquare</em> [preprint]. <a href=\"https://doi.org/10.21203/rs.3.rs-9270723/v1\" target=\"_blank\">https://doi.org/10.21203/rs.3.rs-9270723/v1</a>"
+    links:
+      - label: LinkedIn
+        url: https://www.linkedin.com/in/nolan-reitz-221618383
+
+  - name: "Brianna Hiser"
+    role: "School of Computing Undergraduate Research Experience Fellow — BS, Architectural Engineering, University of Wyoming (May 2026)"
+    preview: "Brianna joined the lab as a School of Computing Undergraduate Research Experience (URE) fellow while completing her BS in Architectural Engineering at UW. Her fellowship work examined the reproducibility, representativity, and transparency of supervised machine learning models in industrial ecology research — contributing to a growing conversation about methodological standards at the intersection of ML and sustainability science."
+    bio: ""
+    recent_work: "Rankin, K. H., Donati, F., Tu, Q., Ward-Bond, J., Reitz, N., Hiser, B., et al. (2026). A call to ensure reproducibility of machine learning applications in industrial ecology. <em>ResearchSquare</em> [preprint]. <a href=\"https://doi.org/10.21203/rs.3.rs-9270723/v1\" target=\"_blank\">https://doi.org/10.21203/rs.3.rs-9270723/v1</a>"

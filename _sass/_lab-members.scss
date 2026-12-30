@@ -1,0 +1,149 @@
+/* ==========================================================================
+   LAB MEMBERS PAGE (/lab-members/)
+   Uses the colors and base styles in _projects.scss
+   ========================================================================== */
+
+.page-banner {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 300px;
+  overflow: hidden;
+  background: $lab-green-dark;
+
+  img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background: linear-gradient(90deg, rgba(8, 24, 17, 0.86) 0, rgba(8, 24, 17, 0.7) 620px, rgba(8, 24, 17, 0) 1120px);
+  }
+}
+
+.page-banner__body { position: relative; z-index: 1; padding-top: 64px; padding-bottom: 40px; }
+
+.projects .page-banner h1 { font-size: 40px; font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; color: #fff; }
+.projects .page-banner p { max-width: 560px; margin-top: 16px; font-size: 20px; line-height: 1.5; color: #fff; }
+
+.members {
+  p { font-size: 18px; line-height: 1.6; color: $lab-ink; }
+  h2 { font-size: 30px; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; color: $lab-ink; }
+
+  .member__role { margin-top: 6px; margin-bottom: 16px; font-size: 17px; line-height: 1.5; color: $lab-muted; }
+}
+
+.lab-pi { background: $lab-green-pale; }
+.lab-pi__inner { padding-top: 48px; padding-bottom: 48px; }
+.lab-pi__photo { display: block; width: 100%; max-width: 380px; height: 400px; margin-bottom: 28px; object-fit: cover; object-position: 50% 30%; border-radius: 10px; }
+
+.members .lab-pi__cv { margin-top: 22px; font-size: 16px; }
+
+.lab-button {
+  display: inline-block;
+  margin-right: 18px;
+  padding: 11px 22px;
+  border-radius: 6px;
+  background: $lab-green;
+  font-weight: 600;
+  text-decoration: none;
+
+  &, &:visited, &:hover { color: #fff; }
+  &:hover { background: #1b4d34; }
+}
+
+.members .member__links {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  font-size: 16px;
+
+  a { margin-right: 24px; padding: 6px 0; font-weight: 600; text-decoration: underline; text-underline-offset: 5px; }
+}
+
+.members__list {
+  padding-top: 64px;
+
+  h2 { margin-bottom: 28px; }
+  h3 { font-size: 26px; font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; color: $lab-ink; }
+}
+
+.member { padding: 36px 0; border-top: 1px solid $lab-line; }
+.member__photo { display: block; width: 200px; height: 200px; margin-bottom: 20px; object-fit: cover; border-radius: 10px; }
+.member__text { max-width: 820px; }
+
+.member__more {
+  margin-top: 16px;
+
+  summary {
+    display: inline-block;
+    padding: 9px 16px;
+    border: 2px solid $lab-green;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: $lab-green;
+    list-style: none;
+    cursor: pointer;
+
+    &::-webkit-details-marker { display: none; }
+    &:hover { background: $lab-green-pale; }
+    &:focus-visible { outline: 3px solid #6dd9a8; outline-offset: 2px; }
+  }
+
+  .member__close { display: none; }
+  &[open] .member__open { display: none; }
+  &[open] .member__close { display: inline; }
+
+  p { margin-top: 18px; }
+}
+
+.members .member__work { font-size: 16px; color: $lab-muted; overflow-wrap: anywhere; }
+
+.members .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.lab-callout { margin-top: 64px; background: $lab-green; }
+.lab-callout__inner { padding-top: 48px; padding-bottom: 48px; }
+.members .lab-callout h2, .members .lab-callout p { color: #fff; }
+.lab-callout p { max-width: 700px; margin-top: 12px; }
+
+.lab-callout__button {
+  display: inline-block;
+  flex-shrink: 0;
+  margin-top: 22px;
+  padding: 12px 22px;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+
+  &, &:visited, &:hover { color: $lab-green-dark; }
+  &:hover { background: $lab-green-pale; }
+}
+
+@media (min-width: 768px) {
+  .page-banner { min-height: 420px; }
+  .page-banner__body { padding-bottom: 52px; }
+  .projects .page-banner h1 { font-size: 56px; }
+  .members h2 { font-size: 40px; }
+
+  .lab-pi__inner { display: flex; align-items: center; padding-top: 72px; padding-bottom: 72px; }
+  .lab-pi__photo { flex: 0 0 34%; width: 34%; height: 440px; margin: 0 64px 0 0; }
+  .lab-pi__text { flex: 1 1 0; min-width: 0; }
+
+  .member { display: flex; align-items: flex-start; }
+  .member__photo { flex: 0 0 220px; width: 220px; height: 220px; margin: 0 48px 0 0; }
+  .member__text { flex: 1 1 0; min-width: 0; }
+
+  .lab-callout__inner { display: flex; align-items: center; justify-content: space-between; }
+  .lab-callout__button { margin: 0 0 0 48px; }
+}

@@ -1,0 +1,109 @@
+/* ==========================================================================
+   TEACHING, PUBLICATIONS AND TALKS
+   Uses the colors and base styles in _projects.scss and _lab-members.scss
+   ========================================================================== */
+
+/* Banner with the photo on the right, so text never covers a face */
+.page-banner--side {
+  display: block;
+
+  img { position: static; display: block; height: 260px; }
+  &::after { display: none; }
+  .page-banner__body { padding-top: 32px; padding-bottom: 36px; }
+}
+
+@media (min-width: 768px) {
+  .page-banner--side {
+    display: flex;
+
+    img { position: absolute; left: auto; right: 0; width: 60%; height: 100%; }
+
+    &::after { display: block; left: 40%; background: linear-gradient(90deg, $lab-green-dark 0, rgba(12, 31, 22, 0.35) 22%, rgba(12, 31, 22, 0) 42%); }
+    .page-banner__body { padding-top: 64px; padding-bottom: 52px; }
+    h1, p { max-width: 40% !important; }
+  }
+}
+
+/* Teaching */
+.course:nth-of-type(even) { background: $lab-green-pale; }
+.course__inner { padding-top: 56px; padding-bottom: 56px; }
+
+.members .course__code { margin-bottom: 6px; font-size: 20px; font-weight: 700; color: $lab-green; }
+
+.course__about {
+  h2 + p { margin-top: 22px; }
+  h3 { margin-top: 32px; font-size: 21px; font-weight: 700; line-height: 1.3; color: $lab-ink; }
+}
+
+.projects .course__about ul { margin-top: 12px; padding-left: 22px; list-style: disc; }
+.projects .course__about li { margin-bottom: 8px; font-size: 18px; line-height: 1.55; }
+
+.course__side {
+  margin-top: 36px;
+
+  dl { margin: 0 0 24px; border-bottom: 1px solid $lab-line; }
+  dl > div { padding: 12px 0; border-top: 1px solid $lab-line; }
+  dt { margin: 0; font-size: 16px; font-weight: 400; line-height: 1.5; color: $lab-muted; }
+  dd { margin: 2px 0 0; font-size: 17px; font-weight: 500; line-height: 1.45; color: $lab-ink; }
+  .lab-button { font-size: 16px; }
+}
+
+.lab-callout--flush { margin-top: 0; }
+
+/* Publications: featured papers */
+.featured-papers {
+  padding-top: 48px;
+  padding-bottom: 56px;
+  background: $lab-green-dark;
+
+  h2 { font-size: 30px; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; color: #fff; }
+}
+
+.featured-papers__list a {
+  display: block;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 4px solid #7fd3a4;
+  text-decoration: none;
+
+  &:hover .featured-papers__more { text-decoration-thickness: 3px; }
+  &:focus-visible { outline: 3px solid #6dd9a8; outline-offset: 6px; }
+}
+
+.featured-papers__venue, .featured-papers__title { display: block; }
+.featured-papers__venue { font-size: 16px; font-weight: 500; line-height: 1.5; color: #c9d8cf; }
+.featured-papers__title { margin-top: 10px; font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; color: #fff; }
+.featured-papers__more { display: inline-block; margin-top: 18px; font-size: 16px; font-weight: 600; color: #fff; text-decoration: underline; text-underline-offset: 6px; }
+
+/* Lists grouped by year */
+.by-year { padding-top: 48px; padding-bottom: 48px; }
+
+.by-year__group {
+  padding-bottom: 36px;
+
+  h2 { padding-bottom: 14px; font-size: 28px; font-weight: 700; line-height: 1.3; letter-spacing: -0.02em; color: $lab-green; }
+  li { padding: 18px 0; border-top: 1px solid $lab-line; }
+}
+
+.projects .by-year__title { font-size: 19px; font-weight: 600; line-height: 1.4; color: $lab-ink; }
+.projects .by-year__title a { text-decoration: underline; text-underline-offset: 4px; }
+.projects .by-year__authors, .projects .by-year__venue { margin-top: 4px; font-size: 16px; line-height: 1.5; color: $lab-muted; }
+.projects .by-year__venue { font-weight: 500; color: $lab-ink; }
+.by-year__authors strong { color: $lab-ink; }
+.by-year__kind { display: block; margin-top: 4px; font-size: 16px; line-height: 1.5; color: $lab-muted; }
+
+@media (min-width: 768px) {
+  .course__inner { display: flex; padding-top: 80px; padding-bottom: 80px; }
+  .course__about { flex: 1 1 0; min-width: 0; padding-right: 80px; }
+  .course__side { flex: 0 0 31%; margin-top: 0; }
+
+  .featured-papers h2 { font-size: 40px; }
+  .featured-papers__list { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 40px; }
+
+  .by-year { padding-top: 64px; }
+  .by-year__group { display: flex; }
+  .by-year__group h2 { flex: 0 0 168px; padding-top: 14px; }
+  .by-year__group ul { flex: 1 1 0; min-width: 0; }
+  .by-year__talk { display: flex; justify-content: space-between; }
+  .by-year__kind { flex: 0 0 140px; margin: 0 0 0 32px; }
+}

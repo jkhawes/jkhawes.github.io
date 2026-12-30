@@ -7,7 +7,7 @@ header:
   teaser: /images/circular-economy-hero.jpg
 hes_contributors:
   - "Nolan Reitz"
-  - "Briana Hiser"
+  - "Brianna Hiser"
 collaborators:
   - name: "University of Michigan"
     url: ""
@@ -132,7 +132,7 @@ The HES lab investigates the social and material dimensions of sustainability â€
     <div><span>Key collaborators:</span> Alireza Taghdisian and Grant Clark (McGill University); Tamar Markov (Ben-Gurion University of the Negev); Benjamin P. Goldstein (University of Michigan); Keagan Rankin, Jesse Ward-Bond, Shoshanna Saxe, and Daniel Posen (University of Toronto); Franco Donati and Simon van Lierde (Leiden University); Qingshi Tu (University of British Columbia)</div>
     <div><span>Outputs:</span>
       Taghdisian, A., Hawes, J. K., Markov, T., Clark, G., &amp; Goldstein, B. P. (in review). Taking stock of the use of machine learning in Industrial Ecology. <em>Journal of Industrial Ecology</em>.<br>
-      <a href="https://doi.org/10.21203/rs.3.rs-9270723/v1" target="_blank">Donati, Tu, Ward-Bond, Reitz, Hiser, et al. (2026). A call to ensure reproducibility of machine learning applications in industrial ecology. <em>ResearchSquare</em> [preprint].</a>
+      <a href="https://doi.org/10.21203/rs.3.rs-9270723/v1" target="_blank">Rankin, Donati, Tu, Ward-Bond, Reitz, Hiser, et al. (2026). A call to ensure reproducibility of machine learning applications in industrial ecology. <em>ResearchSquare</em> [preprint].</a>
     </div>
   </div>
 </div>

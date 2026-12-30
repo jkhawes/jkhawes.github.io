@@ -190,3 +190,164 @@ $lab-line       : #b9c8bd;
   .project-row__text { flex: 1 1 0; min-width: 0; padding-right: 32px; }
   .project-row__status { flex: 0 0 130px; margin-top: 0; }
 }
+
+/* ==========================================================================
+   BROWSE PAGES (/research/topics/, /research/geography/, /research/status/)
+   ========================================================================== */
+
+.projects section[id] { scroll-margin-top: 90px; }
+
+.browse-header {
+  padding-top: 64px;
+
+  h1 {
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    color: $lab-ink;
+  }
+
+  p {
+    max-width: 680px;
+    margin-top: 18px;
+    font-size: 20px;
+    line-height: 1.5;
+    color: $lab-muted;
+  }
+}
+
+.browse-tabs {
+  display: flex;
+  margin-top: 28px;
+  border-bottom: 1px solid $lab-line;
+
+  a {
+    margin-right: 24px;
+    padding: 12px 0;
+    border-bottom: 4px solid transparent;
+    font-size: 17px;
+    font-weight: 500;
+    color: $lab-muted;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &:last-child { margin-right: 0; }
+    &:hover { color: $lab-green; border-bottom-color: $lab-line; }
+  }
+
+  a[aria-current="page"] { border-bottom-color: $lab-green; font-weight: 700; color: $lab-ink; }
+}
+
+/* Topic: photo beside the list, on alternating bands */
+.theme:nth-of-type(even) { background: $lab-green-pale; }
+
+.theme__inner { padding-top: 48px; padding-bottom: 48px; }
+
+.theme__about {
+  img { display: block; width: 100%; height: 220px; object-fit: cover; border-radius: 10px; }
+
+  h2 {
+    margin-top: 22px;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: $lab-ink;
+  }
+
+  p { margin-top: 10px; font-size: 17px; line-height: 1.55; color: $lab-muted; }
+}
+
+.projects .theme__projects { margin-top: 24px; border-bottom: 1px solid $lab-line; }
+
+/* Geography */
+.project-map { margin-top: 40px; background: $lab-green-dark; }
+
+.project-map__inner { padding-top: 40px; padding-bottom: 40px; }
+
+.projects .project-map__panel {
+  display: block;
+  margin: 0 0 28px;
+
+  svg { display: block; width: 100%; height: auto; overflow: hidden; }
+  path { fill: #23402f; stroke: $lab-green-dark; stroke-width: 1; }
+  a path { fill: #7fd3a4; transition: none; }
+  a:hover path, a:focus path { fill: #fff; }
+  a:focus { outline: none; }
+  a:focus-visible path { stroke: #fff; stroke-width: 3; }
+  text { font-size: 17px; font-weight: 700; text-anchor: middle; fill: $lab-green-dark; pointer-events: none; }
+  figcaption { margin: 10px 0 0; font-family: inherit; font-size: 16px; font-weight: 500; line-height: 1.5; color: #fff; }
+}
+
+.projects .project-map__note { font-size: 16px; line-height: 1.5; color: #c9d8cf; }
+
+.places { padding-top: 24px; padding-bottom: 80px; }
+
+/* Status and date */
+.timelines { padding-top: 16px; padding-bottom: 80px; }
+.timeline { margin-top: 48px; }
+
+.timeline__head {
+  padding-bottom: 14px;
+
+  h2 { font-size: 30px; font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; color: $lab-ink; }
+  p { margin-top: 4px; font-size: 16px; line-height: 1.5; color: $lab-muted; }
+}
+
+.timeline--active h2 { color: $lab-green; }
+.timeline--seeking-funding h2 { color: #94420a; }
+
+.timeline__years { display: none; }
+
+.timeline__row {
+  display: block;
+  padding: 16px 0;
+  border-top: 1px solid $lab-line;
+  text-decoration: none;
+
+  &:hover .project-row__title { color: $lab-green; text-decoration: underline; }
+}
+
+.timeline__project, .timeline__track { display: block; }
+
+.timeline__track {
+  position: relative;
+  height: 28px;
+  margin-top: 10px;
+  background: repeating-linear-gradient(90deg, #d5ded7 0, #d5ded7 1px, transparent 1px, transparent calc(100% / var(--years)));
+}
+
+.timeline__bar {
+  position: absolute;
+  top: 6px;
+  left: calc(100% / var(--years) * var(--from));
+  width: calc(100% / var(--years) * var(--length));
+  height: 16px;
+  border-radius: 4px;
+  background: $lab-muted;
+
+  .timeline--active & { background: $lab-green; }
+  .timeline--seeking-funding & { background: #94420a; }
+}
+
+@media (min-width: 768px) {
+  .browse-header h1 { font-size: 56px; }
+  .browse-tabs a { margin-right: 36px; font-size: 18px; }
+
+  .theme__inner { display: flex; align-items: flex-start; padding-top: 64px; padding-bottom: 64px; }
+  .theme__about { flex: 0 0 35%; box-sizing: border-box; padding-right: 48px; }
+  .projects .theme__projects { flex: 1 1 0; min-width: 0; margin-top: 0; }
+
+  .project-map__inner { display: grid; grid-template-columns: 2.4fr 1fr; column-gap: 56px; }
+  .project-map__panel--us { grid-row: 1 / span 2; align-self: center; }
+  .projects .project-map__note { grid-column: 1 / -1; }
+
+  .timeline__head, .timeline__row { display: flex; align-items: flex-end; }
+  .timeline__row { align-items: center; }
+  .timeline__head > div:first-child, .timeline__project { flex: 0 0 45%; box-sizing: border-box; padding-right: 48px; }
+  .timeline__years { display: flex; flex: 1 1 0; }
+  .timeline__years span { flex: 1 1 0; width: 0; font-size: 16px; line-height: 1.5; color: $lab-muted; }
+  .timeline__track { flex: 1 1 0; margin-top: 0; height: 40px; }
+  .timeline__bar { top: 10px; height: 20px; }
+}
