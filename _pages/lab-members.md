@@ -55,7 +55,7 @@ redirect_from:
 <div class="lab-callout__inner projects__wrap">
 <div>
 <h2>Join the lab</h2>
-<p>All lab openings will be posted to Jake’s LinkedIn. Follow Jake there for regular updates on positions and projects.</p>
+<p>We have no open positions right now, and expect to post some in spring 2027. Every opening will be listed here and on Jake’s LinkedIn. Until then, please don’t email about positions that haven’t been posted.</p>
 </div>
 <a class="lab-callout__button" href="https://www.linkedin.com/in/{{ site.author.linkedin }}" target="_blank">Follow on LinkedIn</a>
 </div>

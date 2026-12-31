@@ -18,10 +18,8 @@ permalink: /publications/
 {% assign years = papers | group_by_exp: "p", "p.date | date: '%Y'" %}
 
 <main class="projects">
-  <header class="projects__intro projects__wrap">
-    <h1>Publications</h1>
-    <p>{{ papers.size }} publications, listed by year{% if preprints.size > 0 %}, and {{ preprints.size }} preprints{% endif %}. <a href="{{ site.author.googlescholar }}" target="_blank">See the full profile on Google Scholar</a></p>
-  </header>
+  {% capture intro %}{{ papers.size }} publications, listed by year{% if preprints.size > 0 %}, and {{ preprints.size }} preprints{% endif %}. <a href="{{ site.author.googlescholar }}" target="_blank">See the full profile on Google Scholar</a>{% endcapture %}
+  {% include publications-header.html current="papers" intro=intro %}
 
   <section class="featured-papers">
     <div class="projects__wrap">

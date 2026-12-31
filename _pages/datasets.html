@@ -1,0 +1,29 @@
+---
+layout: default
+title: "Datasets"
+permalink: /datasets/
+---
+{% comment %} Everything here comes from _data/datasets.yml. {% endcomment %}
+{% include base_path %}
+<main class="projects members">
+  {% capture intro %}Open data and code behind our papers, free to download and reuse under each dataset’s license.{% endcapture %}
+  {% include publications-header.html current="datasets" intro=intro %}
+  {% for set in site.data.datasets %}
+  <section class="course">
+    <div class="course__inner projects__wrap">
+      <div class="course__about">
+        <h2>{{ set.title }}</h2>
+        <p>{{ set.description }}</p>
+        <h3>Creators</h3>
+        <p>{{ set.creators | replace: "Jason K. Hawes", "<strong>Jason K. Hawes</strong>" }}</p>
+        <h3>Related paper</h3>
+        <p><a href="{{ set.paper.url }}" target="_blank">{{ set.paper.title }}</a><br>{{ set.paper.venue }}</p>
+      </div>
+      <div class="course__side">
+        <dl>{% for item in set.details %}<div><dt>{{ item.label }}</dt><dd>{{ item.value }}</dd></div>{% endfor %}</dl>
+        <a class="lab-button" href="{{ set.url }}" target="_blank" aria-label="Get the data: {{ set.title }}">Get the data</a>
+      </div>
+    </div>
+  </section>
+  {% endfor %}
+</main>

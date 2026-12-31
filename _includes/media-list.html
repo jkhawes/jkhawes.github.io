@@ -1,0 +1,27 @@
+{% assign years = site.data.media.coverage | group_by: "year" %}
+    <section class="by-year__group" id="writing">
+      <h2>Public writing</h2>
+      <ul>
+        {% for item in site.data.media.writing %}
+        <li class="by-year__talk"><div>
+          <p class="by-year__title"><a href="{{ item.url }}" target="_blank">{{ item.title }}</a></p>
+          <p class="by-year__authors">{{ item.authors }}</p>
+          <p class="by-year__venue">{{ item.venue }}</p>
+        </div><span class="by-year__kind">{{ item.kind }}</span></li>
+        {% endfor %}
+      </ul>
+    </section>
+    <h2 class="earlier-posts__heading" id="media">Media coverage</h2>
+    {% for year in years %}
+    <section class="by-year__group">
+      <h3>{{ year.name }}</h3>
+      <ul>
+        {% for item in year.items %}
+        <li class="by-year__talk"><div>
+          <p class="by-year__title"><a href="{{ item.url }}" target="_blank">{{ item.title }}</a></p>
+          <p class="by-year__venue">{{ item.outlet }}{% if item.language %} (in {{ item.language }}){% endif %}</p>
+        </div><span class="by-year__kind">{{ item.kind }}</span></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}

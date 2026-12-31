@@ -50,6 +50,14 @@
 
 .lab-callout--flush { margin-top: 0; }
 
+/* Tabs shared by the publications, datasets and media pages */
+.members .browse-header p { font-size: 20px; line-height: 1.5; color: $lab-muted; }
+.browse-header + .featured-papers { margin-top: 48px; }
+
+@media (max-width: 767px) {
+  .browse-tabs__more { display: none; }
+}
+
 /* Publications: featured papers */
 .featured-papers {
   padding-top: 48px;

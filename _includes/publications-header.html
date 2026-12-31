@@ -1,0 +1,10 @@
+{% comment %} Shared top of the three publications pages. Pass current ("papers", "datasets" or "media") and intro. {% endcomment %}
+<header class="browse-header projects__wrap">
+  <h1>Publications</h1>
+  <p>{{ include.intro }}</p>
+  <nav class="browse-tabs" aria-label="Publications">
+    <a href="{{ base_path }}/publications/"{% if include.current == "papers" %} aria-current="page"{% endif %}>Papers</a>
+    <a href="{{ base_path }}/datasets/"{% if include.current == "datasets" %} aria-current="page"{% endif %}>Datasets</a>
+    <a href="{{ base_path }}/media/"{% if include.current == "media" %} aria-current="page"{% endif %}>Media<span class="browse-tabs__more"> and public writing</span></a>
+  </nav>
+</header>

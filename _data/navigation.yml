@@ -28,6 +28,13 @@ main:
 
   - title: "Publications"
     url: /publications/
+    children:
+      - title: "Papers"
+        url: /publications/
+      - title: "Datasets"
+        url: /datasets/
+      - title: "Media and public writing"
+        url: /media/
 
   - title: "Talks"
     url: /talks/    

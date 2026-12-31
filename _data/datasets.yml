@@ -1,0 +1,36 @@
+# Datasets on /datasets/, newest first.
+- title: "Reproducibility of applied machine learning in industrial ecology"
+  year: 2026
+  description: "An anonymized survey of the reproducibility practices of 50 industrial ecology studies that use machine learning, with the coding data, analysis notebooks, and environment file needed to rerun it."
+  creators: "Keagan Hudson Rankin, Jason K. Hawes, Jesse Ward-Bond, Nolan Reitz, Brianna Hiser"
+  details:
+    - { label: "Published", value: "2026" }
+    - { label: "Archive", value: "Zenodo" }
+    - { label: "Contains", value: "Survey and coding data, analysis notebooks" }
+    - { label: "License", value: "CC BY 4.0" }
+  url: "https://doi.org/10.5281/zenodo.19153100"
+  paper: { title: "A call to ensure reproducibility of machine learning applications in industrial ecology", venue: "Preprint, Research Square, 2026", url: "https://doi.org/10.21203/rs.3.rs-9270723/v1" }
+
+- title: "Data for: Comparing the carbon footprint of urban and conventional agriculture"
+  year: 2024
+  description: "Farm-level and crop-level results from 73 urban farms and gardens in Europe and the United States, with a comparison set of more than 1,000 published assessments of conventional crops. Includes the R code that reproduces the analysis, codebooks, and the survey given to farmers and gardeners."
+  creators: "Jason K. Hawes, Benjamin P. Goldstein, Joshua P. Newell, Erica Dorr, Silvio Caputo, Runrid Fox-Kämper, Baptiste Grard, Rositsa T. Ilieva, Agnès Fargue-Lelièvre, Lidia Poniży, Victoria Schoen, Kathrin Specht, Nevin Cohen"
+  details:
+    - { label: "Published", value: "January 2024" }
+    - { label: "Archive", value: "Deep Blue Data, University of Michigan" }
+    - { label: "Contains", value: "CSV and Excel files, R code (about 830 MB)" }
+    - { label: "License", value: "CC BY-NC 4.0" }
+  url: "https://doi.org/10.7302/yjtn-gq37"
+  paper: { title: "Comparing the carbon footprints of urban and conventional agriculture", venue: "Nature Cities, 2024", url: "https://doi.org/10.1038/s44284-023-00023-3" }
+
+- title: "Data for: Global service-learning, a systematic review of principles and practice"
+  year: 2022
+  description: "Reference material from each stage of a review of best practices in global service-learning, from abstract screening to thematic coding, along with the final synthesis behind the paper’s 18 guiding principles."
+  creators: "Jason K. Hawes, Rebecca Johnson, Lindsey Payne, Christian Ley, Caitlin A. Grady, Jennifer Domenech, Carly D. Evich, Andrew Kanach, Allison Koeppen, Kristen Roe, Audrey Caprio, Jessica Puente Castro, Paige LeMaster, Ernest R. Blatchley III"
+  details:
+    - { label: "Published", value: "January 2022" }
+    - { label: "Archive", value: "Deep Blue Data, University of Michigan" }
+    - { label: "Contains", value: "CSV files and PDFs (about 4 MB)" }
+    - { label: "License", value: "CC BY-NC 4.0" }
+  url: "https://doi.org/10.7302/wazb-wk46"
+  paper: { title: "Global Service-Learning: A Systematic Review of Principles and Practices", venue: "International Journal of Research on Service-Learning and Community Engagement", url: "https://doi.org/10.37333/001c.31383" }

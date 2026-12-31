@@ -1,0 +1,28 @@
+---
+layout: default
+title: "Media and Public Writing"
+permalink: /media/
+---
+{% comment %} Everything here comes from _data/media.yml. {% endcomment %}
+{% include base_path %}
+<main class="projects">
+  {% capture intro %}Articles and briefs written for a wider audience, and news coverage of our research.{% endcapture %}
+  {% include publications-header.html current="media" intro=intro %}
+  <section class="featured-papers">
+    <div class="projects__wrap">
+      <h2>Start here</h2>
+      <div class="featured-papers__list">
+        {% for item in site.data.media.featured %}
+        <a href="{{ item.url }}" target="_blank">
+          <span class="featured-papers__venue">{{ item.outlet }}</span>
+          <span class="featured-papers__title">{{ item.title }}</span>
+          <span class="featured-papers__more">{{ item.more }}</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  <div class="by-year projects__wrap">
+    {% include media-list.html %}
+  </div>
+</main>
